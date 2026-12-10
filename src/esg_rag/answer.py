@@ -56,6 +56,23 @@ PASSAGE_CHARS = 1_800
 MAX_ANSWER_TOKENS = 600
 NO_ANSWER = "The retrieved reports don't answer this."
 
+# "Which companies…?" questions want breadth. Ranked plainly, a few companies'
+# reports fill every slot (the SAF example got three Alaska Air and two American
+# Airlines passages, while Darling and Green Plains, who make the fuel, ranked
+# 10th and 11th), so the answer said no one else does it. For these questions
+# draw a deeper pool and keep one passage per company. Hosted models take the
+# eight full passages (~4k tokens); the 4k-context local model can't, so with
+# it in the chain passages are shortened to fit the usual budget instead,
+# which can cut a key sentence (Darling's SAF lines start ~1,000 chars in).
+# Other questions are unchanged: a single-company question needs that
+# company's 2nd and 3rd passages.
+LIST_QUESTION = re.compile(r"^\s*(which|who)\b|\b(companies|firms)\b", re.IGNORECASE)
+LIST_POOL = 24
+LIST_K = 8
+LIST_PER_FIRM = 1
+LIST_CONTEXT_CHARS = 16_000  # hosted models only
+LIST_PASSAGE_CHARS = 1_200  # with the local model in the chain
+
 SYSTEM_PROMPT = f"""You answer questions for energy-transition researchers using ONLY the numbered passages below, taken from company sustainability reports.
 
 Rules:
@@ -109,6 +126,45 @@ def build_context(hits: list[Hit], max_chars: int = CONTEXT_CHARS, passage_chars
         used.append(h)
         size += len(part) + 2
     return "\n\n".join(parts), used
+
+
+def is_list_question(question: str) -> bool:
+    return bool(LIST_QUESTION.search(question))
+
+
+def spread_by_firm(hits: list[Hit], k: int, per_firm: int = LIST_PER_FIRM) -> list[Hit]:
+    """Up to k hits in rank order, at most per_firm per company; if that leaves
+    slots empty (few companies matched), fill them with the next-best hits."""
+    counts: dict[str, int] = {}
+    keep: set[int] = set()
+    for i, h in enumerate(hits):
+        if len(keep) == k:
+            break
+        if counts.get(h.firm_id, 0) < per_firm:
+            counts[h.firm_id] = counts.get(h.firm_id, 0) + 1
+            keep.add(i)
+    for i in range(len(hits)):
+        if len(keep) == k:
+            break
+        keep.add(i)
+    return [h for i, h in enumerate(hits) if i in keep]
+
+
+def retrieve(question: str, filters: SearchFilters | None, k: int,
+             search_fn: Callable[..., list[Hit]],
+             hosted_only: bool | None = None) -> tuple[list[Hit], int, int]:
+    """The hits to answer from, the per-passage character limit and the context budget.
+
+    hosted_only: no local model in the provider chain (default: read PROVIDERS)."""
+    if not is_list_question(question):
+        return search_fn(question, filters, k=k), PASSAGE_CHARS, CONTEXT_CHARS
+    k = max(k, LIST_K)
+    hits = spread_by_firm(search_fn(question, filters, k=max(k, LIST_POOL)), k)
+    if hosted_only is None:
+        hosted_only = all(p.name != "local" for p in PROVIDERS)
+    if hosted_only:
+        return hits, PASSAGE_CHARS, LIST_CONTEXT_CHARS
+    return hits, LIST_PASSAGE_CHARS, CONTEXT_CHARS
 
 
 def clean_citations(text: str, n_passages: int) -> tuple[str, list[int]]:
@@ -386,12 +442,12 @@ def answer(
 
     timings: dict[str, float] = {}
     t = time.perf_counter()
-    hits = search_fn(question, filters, k=k)
+    hits, passage_chars, max_chars = retrieve(question, filters, k, search_fn)
     timings["search_ms"] = (time.perf_counter() - t) * 1000
     if not hits:
         return Answer(question, NO_ANSWER, False, [], [], timings)
 
-    context, used = build_context(hits)
+    context, used = build_context(hits, max_chars=max_chars, passage_chars=passage_chars)
     t = time.perf_counter()
     raw = llm_fn(SYSTEM_PROMPT, user_prompt(context, question))
     timings["llm_ms"] = (time.perf_counter() - t) * 1000
@@ -437,9 +493,9 @@ def answer_stream(
 
     timings: dict[str, float] = {}
     t0 = time.perf_counter()
-    hits = search_fn(question, filters, k=k)
+    hits, passage_chars, max_chars = retrieve(question, filters, k, search_fn)
     timings["search_ms"] = (time.perf_counter() - t0) * 1000
-    context, used = build_context(hits) if hits else ("", [])
+    context, used = build_context(hits, max_chars=max_chars, passage_chars=passage_chars) if hits else ("", [])
     yield Passages(used, timings["search_ms"])
     if not used:
         timings["total_ms"] = (time.perf_counter() - t0) * 1000

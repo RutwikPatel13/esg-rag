@@ -1,4 +1,10 @@
-from esg_rag.answer import NO_ANSWER, answer, build_context, clean_citations
+import dataclasses
+
+from esg_rag.answer import (
+    CONTEXT_CHARS, LIST_CONTEXT_CHARS, LIST_K, LIST_PASSAGE_CHARS, NO_ANSWER, PASSAGE_CHARS, answer,
+    build_context, clean_citations,
+    is_list_question, retrieve, spread_by_firm,
+)
 from esg_rag.models import Hit
 
 
@@ -206,3 +212,54 @@ def test_stream_once_parses_sse_and_raises_on_in_stream_errors(monkeypatch: pyte
     assert seen[0].headers["authorization"] == "Bearer k2" and seen[0].url.path == "/chat/completions"
     with pytest.raises(StreamError):
         list(answer_mod.stream_once(GEMINI, "s", "u"))
+
+
+def firm_hit(n: int, firm: str) -> Hit:
+    return dataclasses.replace(hit(n), chunk_id=f"{firm}-{n}", firm_id=firm, firm_name=firm)
+
+
+def test_list_questions_are_told_apart_from_single_company_ones() -> None:
+    assert is_list_question("Which companies are producing sustainable aviation fuel?")
+    assert is_list_question("which utilities plan to retire coal plants?")
+    assert is_list_question("Who has SBTi-validated targets?")
+    assert is_list_question("Name firms with methane targets")
+    assert not is_list_question("What methane targets has ConocoPhillips set?")
+    assert not is_list_question("Did ConocoPhillips earn the OGMP 2.0 Gold Standard Pathway?")
+
+
+def test_spread_by_firm_keeps_rank_order_one_per_firm_then_backfills() -> None:
+    ranked = [firm_hit(0, "A"), firm_hit(1, "B"), firm_hit(2, "A"), firm_hit(3, "B"), firm_hit(4, "C")]
+    assert [h.chunk_id for h in spread_by_firm(ranked, k=3)] == ["A-0", "B-1", "C-4"]
+    # Too few companies to fill k: the next-best hits fill the gap, still in rank order.
+    assert [h.chunk_id for h in spread_by_firm(ranked, k=4)] == ["A-0", "B-1", "A-2", "C-4"]
+    assert spread_by_firm([], k=3) == []
+
+
+def test_retrieve_widens_only_list_questions() -> None:
+    asked: list[int] = []
+
+    def search_fn(q, f, k):  # type: ignore[no-untyped-def]
+        asked.append(k)
+        # Two companies hog the top six; the 7th-ranked company is the one a list answer needs.
+        firms = ["AIR1", "AIR2", "AIR1", "AIR2", "AIR1", "AIR2", "MAKER", "AIR1"] + [f"F{i}" for i in range(k)]
+        return [firm_hit(i, f) for i, f in enumerate(firms[:k])]
+
+    single, chars, budget = retrieve("What methane targets has ConocoPhillips set?", None, 6, search_fn)
+    assert asked[-1] == 6 and len(single) == 6 and (chars, budget) == (PASSAGE_CHARS, CONTEXT_CHARS)
+
+    listed, chars, budget = retrieve("Which companies make sustainable aviation fuel?", None, 6, search_fn, hosted_only=True)
+    assert asked[-1] > LIST_K and len(listed) == LIST_K
+    assert (chars, budget) == (PASSAGE_CHARS, LIST_CONTEXT_CHARS)  # full passages, bigger budget
+    firms = [h.firm_id for h in listed]
+    assert "MAKER" in firms and len(set(firms)) == len(firms)
+
+    _, chars, budget = retrieve("Which companies make SAF?", None, 6, search_fn, hosted_only=False)
+    assert (chars, budget) == (LIST_PASSAGE_CHARS, CONTEXT_CHARS)  # the local model's 4k context
+
+
+def test_list_answers_fit_all_passages_in_either_budget() -> None:
+    hits = [firm_hit(i, f"F{i}") for i in range(LIST_K)]
+    hits = [dataclasses.replace(h, text="word " * 600) for h in hits]  # longer than any passage limit
+    _, hosted = build_context(hits, max_chars=LIST_CONTEXT_CHARS, passage_chars=PASSAGE_CHARS)
+    _, local = build_context(hits, max_chars=CONTEXT_CHARS, passage_chars=LIST_PASSAGE_CHARS)
+    assert len(hosted) == LIST_K and len(local) == LIST_K

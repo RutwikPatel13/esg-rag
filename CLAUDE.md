@@ -120,6 +120,8 @@ Run the relevant tests before calling a change done.
 
 ## Things that will bite you
 
+- `../RP/` in this file means the 2024 notebooks folder (`Energy Transition Initiative/RP`),
+  which no longer sits beside the repo. `seed` reads it via `ESG_RAG_LEGACY_DIR`.
 - **Disk is nearly full** (about 13 GB free on a 460 GB drive). PDFs are never
   stored; check free space before anything that writes GBs.
 - Legacy candidates are often another firm's report (84 URLs have several

@@ -1,0 +1,5841 @@
+{
+  "meta": {
+    "run_at": "20261001T171047Z_answerable36_fy22-23_rerank",
+    "set": "answerable 36, FY2022+FY2023 index",
+    "rerank": true,
+    "k": 10
+  },
+  "n": 36,
+  "errors": 0,
+  "overall": {
+    "recall@5": 0.6398148148148148,
+    "recall@10": 0.7444444444444445,
+    "mrr@10": 0.6127645502645502,
+    "ndcg@10": 0.6172854217275697
+  },
+  "latency_ms": {
+    "p50": 19192.331854370423,
+    "p95": 58190.92156231636
+  },
+  "by_type": {
+    "lexical": {
+      "n": 7,
+      "recall@5": 0.7142857142857143,
+      "recall@10": 0.7142857142857143,
+      "mrr@10": 0.619047619047619,
+      "ndcg@10": 0.6428571428571429
+    },
+    "semantic": {
+      "n": 7,
+      "recall@5": 0.5714285714285714,
+      "recall@10": 0.5714285714285714,
+      "mrr@10": 0.33333333333333337,
+      "ndcg@10": 0.3945513581632736
+    },
+    "table": {
+      "n": 10,
+      "recall@5": 0.7,
+      "recall@10": 0.9,
+      "mrr@10": 0.6767857142857143,
+      "ndcg@10": 0.727972796369052
+    },
+    "company": {
+      "n": 6,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 0.8888888888888888,
+      "ndcg@10": 0.9166666666666666
+    },
+    "multi": {
+      "n": 6,
+      "recall@5": 0.1722222222222222,
+      "recall@10": 0.4666666666666666,
+      "mrr@10": 0.548611111111111,
+      "ndcg@10": 0.3634479518931793
+    }
+  },
+  "worst": [
+    {
+      "id": "lex-01",
+      "type": "lexical",
+      "query": "Did ConocoPhillips earn the OGMP 2.0 Gold Standard Pathway for its methane reporting?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 31961.560459109023,
+      "expected": [
+        {
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            4,
+            17,
+            24
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            33,
+            34
+          ],
+          "kind": "text",
+          "score": 6.198,
+          "relevant": false,
+          "text": "regulatory-required methane emissions reporting. While emissions inventories required by the EPA and other regulators today are based on equipment count and pro"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            31,
+            32
+          ],
+          "kind": "text",
+          "score": 4.9567,
+          "relevant": false,
+          "text": "As part of OGMP 2.0, we committed to reporting methane emissions for all material sources from both operated and non-operated assets, according to our reporting"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            15,
+            15
+          ],
+          "kind": "text",
+          "score": 3.6631,
+          "relevant": false,
+          "text": "Published a progress report in the 2024 Proxy Statement on our Plan for the Energy Transition to describe key milestones achieved throughout 2023 as we manage e"
+        },
+        {
+          "firm": "APA CORP",
+          "firm_id": "001678",
+          "sha256": "455b5c1959fe",
+          "pages": [
+            39,
+            39
+          ],
+          "kind": "text",
+          "score": -2.9582,
+          "relevant": false,
+          "text": "We continue our long-standing participation in industry partnerships focused on reducing methane emissions by setting and meeting goals, cooperating in knowledg"
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": -6.8867,
+          "relevant": false,
+          "text": "Chevron is working with 64% decrease in upstream methane intensity since 2016 64% decrease in upstream methane intensity since 2016 64% decrease in upstream met"
+        },
+        {
+          "firm": "BLACK HILLS CORP",
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            47,
+            47
+          ],
+          "kind": "table",
+          "score": -9.0729,
+          "relevant": false,
+          "text": "|Natural Gas Distribution Segment - Publicly Reported Data||| |---|---|---| |NGSI participants are encouraged to publicly report the following data each year. N"
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": -9.306,
+          "relevant": false,
+          "text": "methane our goal is simple – keep methane in the pipe our approach Chevron’s ambition is to be a global leader in methane emissions performance. We believe addr"
+        },
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            64,
+            64
+          ],
+          "kind": "table",
+          "score": -10.0027,
+          "relevant": false,
+          "text": "|Ref. No.|Refer to the “Definitions” column for more information on each metric.|2021|2022|2023 Current Year|Definitions| |---|---|---|---|---|---| ||||||All me"
+        },
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            68,
+            68
+          ],
+          "kind": "table",
+          "score": -10.7218,
+          "relevant": false,
+          "text": "|Ref. No.|Refer to the “Definitions” column for more information on each metric.|2021|2022|2023 Current Year|Definitions| |---|---|---|---|---|---| |2.4|Fugitiv"
+        },
+        {
+          "firm": "HELEN OF TROY LTD",
+          "firm_id": "005572",
+          "sha256": "434ed1f8fce8",
+          "pages": [
+            4,
+            4
+          ],
+          "kind": "table",
+          "score": -10.8131,
+          "relevant": false,
+          "text": "|Period|Fiscal year (“fiscal”) 2023: March 1, 2022 to February 28, 2023 All data is reflected as fiscal, unless otherwise indicated| |---|---| |Frequency Annual"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "lex-04",
+      "type": "lexical",
+      "query": "What is Cummins' Destination Zero strategy?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 18685.161542147398,
+      "expected": [
+        {
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            2,
+            7
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            21,
+            22
+          ],
+          "kind": "text",
+          "score": 8.3228,
+          "relevant": false,
+          "text": "adoption of new technology powertrains: Announced in early 2022, Destination Zero is the company’s product decarbonization strategy—investing in and advancing l"
+        },
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            70,
+            71
+          ],
+          "kind": "text",
+          "score": 7.6608,
+          "relevant": false,
+          "text": "Each application has its own unique challenges to reducing carbon. The company’s Destination Zero strategy maintains it is critical to reduce carbon as quickly "
+        },
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            69,
+            70
+          ],
+          "kind": "text",
+          "score": 7.5995,
+          "relevant": false,
+          "text": "BUILDING ON A HISTORY OF INNOVATION TO PURSUE DECARBONIZATION GOALS Cummins started rolling out its Destination Zero strategy for product decarbonization in 202"
+        },
+        {
+          "firm": "PTC INC",
+          "firm_id": "018699",
+          "sha256": "907a1142c2ec",
+          "pages": [
+            16,
+            17
+          ],
+          "kind": "text",
+          "score": 4.3724,
+          "relevant": false,
+          "text": "DESIGN › CUMMINS USES GENERATIVE DESIGN TO OPTIMIZE NEW PRODUCT DESIGNS TO PRIORITIZE SUSTAINABILITY Making today’s internal combustion engine- based transport "
+        },
+        {
+          "firm": "VAIL RESORTS INC",
+          "firm_id": "064344",
+          "sha256": "35c8923f379d",
+          "pages": [
+            8,
+            8
+          ],
+          "kind": "text",
+          "score": -6.0111,
+          "relevant": false,
+          "text": "Announced in 2017, Commitment to Zero is our bold goal to reach a zero net operating footprint by 2030, including zero net emissions, zero waste to landfill, an"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "sem-02",
+      "type": "semantic",
+      "query": "Which rendering company's joint venture was the biggest maker of renewable diesel in 2023 and is adding jet fuel output?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 14109.840166987851,
+      "expected": [
+        {
+          "firm_id": "030651",
+          "sha256": "d088b59fac1a",
+          "pages": [
+            3,
+            5
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "DARLING INGREDIENTS INC",
+          "firm_id": "030651",
+          "sha256": "d088b59fac1a",
+          "pages": [
+            17,
+            18
+          ],
+          "kind": "text",
+          "score": 3.3685,
+          "relevant": false,
+          "text": "Diamond Green Diesel In 2011, Darling partnered with Valero Energy on a 50/50 joint venture—Diamond Green Diesel (DGD). With plants in Norco, Louisiana, and Por"
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            22,
+            23
+          ],
+          "kind": "text",
+          "score": 0.3187,
+          "relevant": false,
+          "text": "We distributed our renewable diesel from El Segundo to limited suppliers and retailers in California. We are developing renewable natural gas (RNG) projects tha"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            16,
+            16
+          ],
+          "kind": "text",
+          "score": -0.1227,
+          "relevant": false,
+          "text": "In 2023, we piloted the use of hydrogen fuel cell vehicles (FCVs) in Europe and Japan. These initiatives will provide us with more information about the right F"
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            14,
+            15
+          ],
+          "kind": "text",
+          "score": -0.7168,
+          "relevant": false,
+          "text": "Aligning Our Capital Investments With Our Net Zero Pathway A significant portion of American’s capital spending — from the billions of dollars we have invested "
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            22,
+            22
+          ],
+          "kind": "text",
+          "score": -0.7581,
+          "relevant": false,
+          "text": "new energies building businesses to help reduce the carbon emissions of major industries and hard-to-abate sectors our approach We aim to help customers meet th"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            19,
+            19
+          ],
+          "kind": "text",
+          "score": -1.0844,
+          "relevant": false,
+          "text": "In 2023, AWS started transitioning to hydrotreated vegetable oil (HVO) to power backup generators at its data centers in the U.S. and Europe. HVO is a type of r"
+        },
+        {
+          "firm": "HP INC",
+          "firm_id": "005606",
+          "sha256": "f6b79c9bfc36",
+          "pages": [
+            30,
+            31
+          ],
+          "kind": "text",
+          "score": -1.0893,
+          "relevant": false,
+          "text": "Learn more about how we are reducing GHG emissions across our value chain in Supply chain and Product use. Stationary combustion (natural gas and diesel) 126,48"
+        },
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            29,
+            30
+          ],
+          "kind": "text",
+          "score": -1.1683,
+          "relevant": false,
+          "text": "Expected emission reductions from these investments are shown below, with a goal of achieving not only low-carbon ethanol but potentially net-zero ethanol. SAF:"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            26,
+            26
+          ],
+          "kind": "text",
+          "score": -1.7843,
+          "relevant": false,
+          "text": "Collectively, these projects represent 28 gigawatts (GW) of renewable energy capacity, making Amazon the world’s largest corporate purchaser of renewable energy"
+        },
+        {
+          "firm": "KNIFE RIVER CORP",
+          "firm_id": "042950",
+          "sha256": "3996a7ef4e3f",
+          "pages": [
+            18,
+            18
+          ],
+          "kind": "text",
+          "score": -1.8155,
+          "relevant": false,
+          "text": "Engine performance, engine maintenance and fuel efficiency results have been positive. Renewable diesel accounted for approximately 27% of the company’s total d"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "sem-05",
+      "type": "semantic",
+      "query": "How much fermentation CO2 does a corn ethanol producer expect to sequester each year once its plants are linked to storage?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 14434.67341689393,
+      "expected": [
+        {
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            39,
+            40
+          ],
+          "kind": "text",
+          "score": -3.2481,
+          "relevant": false,
+          "text": "Identifying Dependencies Each of our biorefineries uses on average approximately 31 million bushels of corn annually, and we rely on our strong relationships wi"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            109,
+            109
+          ],
+          "kind": "text",
+          "score": -4.2923,
+          "relevant": false,
+          "text": "Responsibly Sourced Natural Gas Responsibly sourced natural gas, or certified natural gas, is conventional natural gas that has been certified as having met cer"
+        },
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            27,
+            28
+          ],
+          "kind": "text",
+          "score": -4.8501,
+          "relevant": false,
+          "text": "By extracting additional yield from fiber, we create more value with the same kernel of corn. We also recognize that there may be some unexpected outcomes in a "
+        },
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            27,
+            28
+          ],
+          "kind": "text",
+          "score": -5.1714,
+          "relevant": false,
+          "text": "https://iopscience.iop.org/article/10.1088/1748-9326/ abde08/pdf Carbon Reduction Strategy We continue to adapt our carbon reduction strategy as the viability a"
+        },
+        {
+          "firm": "POTLATCHDELTIC CORP",
+          "firm_id": "008692",
+          "sha256": "570c97427b65",
+          "pages": [
+            53,
+            54
+          ],
+          "kind": "text",
+          "score": -7.3009,
+          "relevant": false,
+          "text": "LAND-BASED REMOVALS › STORED IN PRODUCTS approximately 1.0 million metric tons CO2e over the next 100 years. Our wood products facilities sold approximately 1.7"
+        },
+        {
+          "firm": "POTLATCHDELTIC CORP",
+          "firm_id": "008692",
+          "sha256": "570c97427b65",
+          "pages": [
+            109,
+            109
+          ],
+          "kind": "table",
+          "score": -8.4406,
+          "relevant": false,
+          "text": "|Carbon Removal and Storage 1, 2 As of December 31|| |---|---| |**2022**|**20213**| |_(Metric Tons CO2e)_ **Land Based** **Scope 1** Net Change in Our Timberlan"
+        },
+        {
+          "firm": "OWENS CORNING",
+          "firm_id": "008214",
+          "sha256": "fa086a2e8dc5",
+          "pages": [
+            276,
+            276
+          ],
+          "kind": "text",
+          "score": -8.6303,
+          "relevant": false,
+          "text": "The other converts scrap/damaged rolls by splicing them, removing quality defects, and telescoping them, so they can be used for roofing applications in areas w"
+        },
+        {
+          "firm": "HERSHEY CO",
+          "firm_id": "005597",
+          "sha256": "9bb27a3f0f70",
+          "pages": [
+            49,
+            50
+          ],
+          "kind": "text",
+          "score": -8.9662,
+          "relevant": false,
+          "text": "The EPA and Hershey have each committed $1 million to extend the range of climate-resilient practices and number of participating Land O’Lakes-member farms. In "
+        },
+        {
+          "firm": "CORTEVA INC",
+          "firm_id": "035168",
+          "sha256": "605f648c7fdf",
+          "pages": [
+            34,
+            34
+          ],
+          "kind": "table",
+          "score": -9.0105,
+          "relevant": false,
+          "text": "||Scope 1 and 2 Operational emissions|Scope 3 Upstream & downstream emissions| |---|---|---| |**Total** **emissions**|**932,000** **CO2-eq MT/year**|**6,190,000"
+        },
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            64,
+            64
+          ],
+          "kind": "table",
+          "score": -9.1368,
+          "relevant": false,
+          "text": "|Ref. No.|Refer to the “Definitions” column for more information on each metric.|2021|2022|2023 Current Year|Definitions| |---|---|---|---|---|---| ||||||All me"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "sem-06",
+      "type": "semantic",
+      "query": "What levers is the West Coast airline counting on to reach its 2040 climate goal?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 15074.555625207722,
+      "expected": [
+        {
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            22,
+            22
+          ],
+          "kind": "text",
+          "score": -0.1432,
+          "relevant": false,
+          "text": "Combining our business plans and insights from our progress to date with data-informed assumptions about future technology availability, we developed a projecte"
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            67,
+            68
+          ],
+          "kind": "text",
+          "score": -0.4025,
+          "relevant": false,
+          "text": "targets depends on a number of factors outside our control, including for example the work of engine and airframe manufacturers, SAF producers and other industr"
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            12,
+            13
+          ],
+          "kind": "text",
+          "score": -0.4143,
+          "relevant": false,
+          "text": "It is based on American’s current estimates about the role of key levers in reducing our GHG emissions between now and 2050. The pathway includes assumptions ab"
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            11,
+            12
+          ],
+          "kind": "text",
+          "score": -1.5884,
+          "relevant": false,
+          "text": "Our aim is to achieve net zero GHG emissions by 2050. To drive progress, we have set an intermediate target to reduce GHG emissions intensity by 45% by 2035, re"
+        },
+        {
+          "firm": "GOODYEAR TIRE & RUBBER CO",
+          "firm_id": "005234",
+          "sha256": "4fec7b27cbe1",
+          "pages": [
+            21,
+            21
+          ],
+          "kind": "text",
+          "score": -4.2226,
+          "relevant": false,
+          "text": "In December 2021, we announced our climate ambition, which includes our goal to reach net-zero Scope 1, 2 and certain Scope 3 greenhouse gas emissions by 2050, "
+        },
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            20,
+            21
+          ],
+          "kind": "text",
+          "score": -4.9946,
+          "relevant": false,
+          "text": "GOAL Reduce ground service equipment (GSE) fleet emissions average by 50% per unit PROGRESS IN 2023 1.52 g per bhp-hr and 14.6% improvement from baseline. Suppl"
+        },
+        {
+          "firm": "CSX CORP",
+          "firm_id": "002574",
+          "sha256": "1fd59adde605",
+          "pages": [
+            46,
+            46
+          ],
+          "kind": "text",
+          "score": -5.906,
+          "relevant": false,
+          "text": "This target was set based on the best levers available at the time. However, as new technologies and innovations emerge, new and promising levers are available "
+        },
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            23,
+            25
+          ],
+          "kind": "text",
+          "score": -5.9361,
+          "relevant": false,
+          "text": "This innovation not only enhances safety, but also streamlines operations, resulting in reduced fuel consumption and shortened flight durations. In 2023 alone, "
+        },
+        {
+          "firm": "ENERSYS",
+          "firm_id": "160893",
+          "sha256": "a87370ce3ff6",
+          "pages": [
+            58,
+            58
+          ],
+          "kind": "table",
+          "score": -5.9404,
+          "relevant": false,
+          "text": "||| |---|---| |E1-2: POLICIES RELATED TO CLIMATE CHANGE MITIGATION AND ADAPTATION|| |20-22|EnerSys’ Climate Change Policyoutlines our processes, commitments and"
+        },
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            18,
+            18
+          ],
+          "kind": "text",
+          "score": -6.3533,
+          "relevant": false,
+          "text": "Therefore, Cummins does not foresee modifying the 2030 goals in PLANET 2050 at this time. Two of the 2030 goals in PLANET 2050 align with the Science Based Targ"
+        }
+      ],
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "lex-01",
+      "type": "lexical",
+      "query": "Did ConocoPhillips earn the OGMP 2.0 Gold Standard Pathway for its methane reporting?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 31961.560459109023,
+      "expected": [
+        {
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            4,
+            17,
+            24
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            33,
+            34
+          ],
+          "kind": "text",
+          "score": 6.198,
+          "relevant": false,
+          "text": "regulatory-required methane emissions reporting. While emissions inventories required by the EPA and other regulators today are based on equipment count and pro"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            31,
+            32
+          ],
+          "kind": "text",
+          "score": 4.9567,
+          "relevant": false,
+          "text": "As part of OGMP 2.0, we committed to reporting methane emissions for all material sources from both operated and non-operated assets, according to our reporting"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            15,
+            15
+          ],
+          "kind": "text",
+          "score": 3.6631,
+          "relevant": false,
+          "text": "Published a progress report in the 2024 Proxy Statement on our Plan for the Energy Transition to describe key milestones achieved throughout 2023 as we manage e"
+        },
+        {
+          "firm": "APA CORP",
+          "firm_id": "001678",
+          "sha256": "455b5c1959fe",
+          "pages": [
+            39,
+            39
+          ],
+          "kind": "text",
+          "score": -2.9582,
+          "relevant": false,
+          "text": "We continue our long-standing participation in industry partnerships focused on reducing methane emissions by setting and meeting goals, cooperating in knowledg"
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": -6.8867,
+          "relevant": false,
+          "text": "Chevron is working with 64% decrease in upstream methane intensity since 2016 64% decrease in upstream methane intensity since 2016 64% decrease in upstream met"
+        },
+        {
+          "firm": "BLACK HILLS CORP",
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            47,
+            47
+          ],
+          "kind": "table",
+          "score": -9.0729,
+          "relevant": false,
+          "text": "|Natural Gas Distribution Segment - Publicly Reported Data||| |---|---|---| |NGSI participants are encouraged to publicly report the following data each year. N"
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": -9.306,
+          "relevant": false,
+          "text": "methane our goal is simple – keep methane in the pipe our approach Chevron’s ambition is to be a global leader in methane emissions performance. We believe addr"
+        },
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            64,
+            64
+          ],
+          "kind": "table",
+          "score": -10.0027,
+          "relevant": false,
+          "text": "|Ref. No.|Refer to the “Definitions” column for more information on each metric.|2021|2022|2023 Current Year|Definitions| |---|---|---|---|---|---| ||||||All me"
+        },
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            68,
+            68
+          ],
+          "kind": "table",
+          "score": -10.7218,
+          "relevant": false,
+          "text": "|Ref. No.|Refer to the “Definitions” column for more information on each metric.|2021|2022|2023 Current Year|Definitions| |---|---|---|---|---|---| |2.4|Fugitiv"
+        },
+        {
+          "firm": "HELEN OF TROY LTD",
+          "firm_id": "005572",
+          "sha256": "434ed1f8fce8",
+          "pages": [
+            4,
+            4
+          ],
+          "kind": "table",
+          "score": -10.8131,
+          "relevant": false,
+          "text": "|Period|Fiscal year (“fiscal”) 2023: March 1, 2022 to February 28, 2023 All data is reflected as fiscal, unless otherwise indicated| |---|---| |Frequency Annual"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "lex-04",
+      "type": "lexical",
+      "query": "What is Cummins' Destination Zero strategy?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 18685.161542147398,
+      "expected": [
+        {
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            2,
+            7
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            21,
+            22
+          ],
+          "kind": "text",
+          "score": 8.3228,
+          "relevant": false,
+          "text": "adoption of new technology powertrains: Announced in early 2022, Destination Zero is the company’s product decarbonization strategy—investing in and advancing l"
+        },
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            70,
+            71
+          ],
+          "kind": "text",
+          "score": 7.6608,
+          "relevant": false,
+          "text": "Each application has its own unique challenges to reducing carbon. The company’s Destination Zero strategy maintains it is critical to reduce carbon as quickly "
+        },
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            69,
+            70
+          ],
+          "kind": "text",
+          "score": 7.5995,
+          "relevant": false,
+          "text": "BUILDING ON A HISTORY OF INNOVATION TO PURSUE DECARBONIZATION GOALS Cummins started rolling out its Destination Zero strategy for product decarbonization in 202"
+        },
+        {
+          "firm": "PTC INC",
+          "firm_id": "018699",
+          "sha256": "907a1142c2ec",
+          "pages": [
+            16,
+            17
+          ],
+          "kind": "text",
+          "score": 4.3724,
+          "relevant": false,
+          "text": "DESIGN › CUMMINS USES GENERATIVE DESIGN TO OPTIMIZE NEW PRODUCT DESIGNS TO PRIORITIZE SUSTAINABILITY Making today’s internal combustion engine- based transport "
+        },
+        {
+          "firm": "VAIL RESORTS INC",
+          "firm_id": "064344",
+          "sha256": "35c8923f379d",
+          "pages": [
+            8,
+            8
+          ],
+          "kind": "text",
+          "score": -6.0111,
+          "relevant": false,
+          "text": "Announced in 2017, Commitment to Zero is our bold goal to reach a zero net operating footprint by 2030, including zero net emissions, zero waste to landfill, an"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "lex-06",
+      "type": "lexical",
+      "query": "Murphy Oil Scope 3 Category 11 use of sold products emissions",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 14966.05470799841,
+      "expected": [
+        {
+          "firm_id": "007620",
+          "sha256": "530facbd386b",
+          "pages": [
+            19,
+            27
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "MURPHY OIL CORP",
+          "firm_id": "007620",
+          "sha256": "530facbd386b",
+          "pages": [
+            27,
+            27
+          ],
+          "kind": "text",
+          "score": 7.846,
+          "relevant": true,
+          "text": "Scope 3 Emissions We use the guidance prescribed in the “Estimating Petroleum Industry Value Chain (Scope 3) Greenhouse Gas Emissions: Overview of Methodologies"
+        },
+        {
+          "firm": "FOSSIL GROUP INC",
+          "firm_id": "028118",
+          "sha256": "c50dc12d2fce",
+          "pages": [
+            23,
+            24
+          ],
+          "kind": "text",
+          "score": 6.2,
+          "relevant": false,
+          "text": "Base year Scope 3, Category 11: Use of sold products emissions covered by target (metric tons CO2e) Base year Scope 3, Category 12: End-of-life treatment of sol"
+        },
+        {
+          "firm": "FOSSIL GROUP INC",
+          "firm_id": "028118",
+          "sha256": "c50dc12d2fce",
+          "pages": [
+            27,
+            28
+          ],
+          "kind": "text",
+          "score": 6.0946,
+          "relevant": false,
+          "text": "Scope 3, Category 11: Use of sold products emissions in reporting year covered by target (metric tons CO2e) Scope 3, Category 12: End-of-life treatment of sold "
+        },
+        {
+          "firm": "ENCORE WIRE CORP",
+          "firm_id": "025572",
+          "sha256": "e81c7811a64b",
+          "pages": [
+            22,
+            22
+          ],
+          "kind": "text",
+          "score": 5.9804,
+          "relevant": false,
+          "text": "Energy and GHG Emissions › Greenhouse Gas Emissions › Scope 3 Emissions Consistent with companies in our industry, Use of Sold Products is our largest scope 3 c"
+        },
+        {
+          "firm": "BAKER HUGHES CO",
+          "firm_id": "032106",
+          "sha256": "39d26d3db724",
+          "pages": [
+            79,
+            80
+          ],
+          "kind": "text",
+          "score": 5.5964,
+          "relevant": false,
+          "text": "Approaching scope 3 › Our use of sold products influence on scope 3 emissions As category 11 makes up 98.2% of all scope 3 emissions, these changes to volume an"
+        },
+        {
+          "firm": "MURPHY OIL CORP",
+          "firm_id": "007620",
+          "sha256": "530facbd386b",
+          "pages": [
+            106,
+            106
+          ],
+          "kind": "table",
+          "score": 4.9348,
+          "relevant": false,
+          "text": "|No.|Indicator|Units|2021|2022|Comments| |---|---|---|---|---|---| |**4. GHG Emissions Intensity**|||||| |4.1|Scope 1 + Scope 2 Upstream GHG Intensity|kilograms"
+        },
+        {
+          "firm": "OTIS WORLDWIDE CORP",
+          "firm_id": "036190",
+          "sha256": "bbbd550f5d9d",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": 4.9196,
+          "relevant": false,
+          "text": "In 2023, we used the GHG Protocol Scope 3 Evaluator (Quantis) to complete the screening of our scope 3 emissions and assess the estimated impact of individual c"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            35,
+            35
+          ],
+          "kind": "text",
+          "score": 4.3231,
+          "relevant": false,
+          "text": "We calculate Scope 3 emissions using the Greenhouse Gas Protocol and the Ipieca 2016 Estimating Petroleum Industry Value Chain (Scope 3) Greenhouse Gas Emission"
+        },
+        {
+          "firm": "MURPHY OIL CORP",
+          "firm_id": "007620",
+          "sha256": "530facbd386b",
+          "pages": [
+            19,
+            19
+          ],
+          "kind": "table",
+          "score": 4.3097,
+          "relevant": true,
+          "text": "||TCFD Core Elements|Efforts and Reporting Enhancements| |---|---|---| |**Governance**|The organization’s governance around climate-related risks and opportunit"
+        },
+        {
+          "firm": "FMC CORP",
+          "firm_id": "004510",
+          "sha256": "f87379cd39e1",
+          "pages": [
+            14,
+            14
+          ],
+          "kind": "text",
+          "score": 4.2471,
+          "relevant": false,
+          "text": "We are tackling this by focusing on emissions from purchased goods and services – specifically the raw materials used to make our products (otherwise referred t"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "lex-07",
+      "type": "lexical",
+      "query": "Are Hershey's Scope 1, 2 and 3 reduction targets validated by SBTi, and what about FLAG targets?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13108.590750023723,
+      "expected": [
+        {
+          "firm_id": "005597",
+          "sha256": "9bb27a3f0f70",
+          "pages": [
+            62
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "HERSHEY CO",
+          "firm_id": "005597",
+          "sha256": "9bb27a3f0f70",
+          "pages": [
+            62,
+            62
+          ],
+          "kind": "text",
+          "score": 6.9603,
+          "relevant": true,
+          "text": "Progress on Emissions With a detailed understanding of our footprint, ambitious science-based targets drive our progress on emissions reduction. Our absolute Sc"
+        },
+        {
+          "firm": "ADIENT PLC",
+          "firm_id": "027333",
+          "sha256": "ed027a3bfd27",
+          "pages": [
+            24,
+            25
+          ],
+          "kind": "text",
+          "score": 4.4391,
+          "relevant": false,
+          "text": "We recognize the importance of protecting our planet’s air and water quality, preserving forests and biodiversity, and taking steps to reduce greenhouse gas emi"
+        },
+        {
+          "firm": "HERSHEY CO",
+          "firm_id": "005597",
+          "sha256": "9bb27a3f0f70",
+          "pages": [
+            62,
+            63
+          ],
+          "kind": "text",
+          "score": 4.0681,
+          "relevant": true,
+          "text": "Emissions in Our Operations on page 63 and Reducing Emissions in Our Value Chain on pages 64-65. Robust Data and Accounting We continue to improve the rigor of "
+        },
+        {
+          "firm": "HERSHEY CO",
+          "firm_id": "005597",
+          "sha256": "9bb27a3f0f70",
+          "pages": [
+            64,
+            64
+          ],
+          "kind": "text",
+          "score": 3.9364,
+          "relevant": false,
+          "text": "• Bringing our deforestation and conversion-free target forward to 2025 • Scaling existing no-deforestation and regenerative agriculture projects from pilot pha"
+        },
+        {
+          "firm": "ADTRAN HOLDINGS INC",
+          "firm_id": "030576",
+          "sha256": "c541d5787922",
+          "pages": [
+            10,
+            10
+          ],
+          "kind": "text",
+          "score": 3.0288,
+          "relevant": false,
+          "text": "Target requirements for Scope 3 are similar to Scope 1+2, with the exception that at least 90 % of total Scope 3 must be covered. Again, the near-term target is"
+        },
+        {
+          "firm": "CADENCE DESIGN SYSTEMS INC",
+          "firm_id": "013421",
+          "sha256": "aad49b9e1b81",
+          "pages": [
+            30,
+            31
+          ],
+          "kind": "text",
+          "score": 3.0013,
+          "relevant": false,
+          "text": "* Scope 1, Scope 2 (market-based), and Scope 3 Categories 1-8, 11, 12, and 15. Calculated in accordance with the GHG Protocol and 3rd party verified to the ISO "
+        },
+        {
+          "firm": "THOR INDUSTRIES INC",
+          "firm_id": "010549",
+          "sha256": "a21ca548cfea",
+          "pages": [
+            27,
+            27
+          ],
+          "kind": "text",
+          "score": 2.8085,
+          "relevant": false,
+          "text": "As we build for the future, we continue to align our environmental actions with the UNGC’s SDGs of Climate Action and Clean Water and Sanitation. These environm"
+        },
+        {
+          "firm": "CARLISLE COS INC",
+          "firm_id": "002771",
+          "sha256": "b65064ee7e31",
+          "pages": [
+            31,
+            33
+          ],
+          "kind": "text",
+          "score": 2.3337,
+          "relevant": false,
+          "text": "Climate-Related Disclosures › 2023 Scope 3 Intensity Targets* *In accordance with SBTi requirements, Carlisle developed its scope 3 reduction goals under the fo"
+        },
+        {
+          "firm": "PALO ALTO NETWORKS INC",
+          "firm_id": "171067",
+          "sha256": "7e3ce4a460de",
+          "pages": [
+            23,
+            23
+          ],
+          "kind": "text",
+          "score": 1.7156,
+          "relevant": false,
+          "text": "-90% • Scope 3 (Sustainable Value Chain – Customers): We commit to reduce Scope 3 emissions intensity from our customers’ use of our sold products by 40% per $U"
+        },
+        {
+          "firm": "CIGNA GROUP (THE)",
+          "firm_id": "002547",
+          "sha256": "78f8e1e0f275",
+          "pages": [
+            51,
+            51
+          ],
+          "kind": "text",
+          "score": 1.5163,
+          "relevant": false,
+          "text": "Scope 2 emissions from purchased electricity are the largest drivers of our building-related emissions and overall operational GHG footprint. In 2023, our combi"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "lex-08",
+      "type": "lexical",
+      "query": "Johnson Controls CDP climate change score",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 14936.675500124693,
+      "expected": [
+        {
+          "firm_id": "006268",
+          "sha256": "1a1878d08ccf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "JOHNSON CONTROLS INTL PLC",
+          "firm_id": "006268",
+          "sha256": "1a1878d08ccf",
+          "pages": [
+            6,
+            8
+          ],
+          "kind": "text",
+          "score": 5.4893,
+          "relevant": true,
+          "text": "Let this seven-year countdown mark the beginning of the net zero building era. Climate change is the defining theme of this century. With seven years to cut emi"
+        },
+        {
+          "firm": "JOHNSON CONTROLS INTL PLC",
+          "firm_id": "006268",
+          "sha256": "1a1878d08ccf",
+          "pages": [
+            76,
+            77
+          ],
+          "kind": "text",
+          "score": 4.7941,
+          "relevant": false,
+          "text": "We track progress and impact on these areas through our annual sustainability reporting. Our CDP reporting includes our Climate Change Disclosure and Water Secu"
+        },
+        {
+          "firm": "JOHNSON CONTROLS INTL PLC",
+          "firm_id": "006268",
+          "sha256": "1a1878d08ccf",
+          "pages": [
+            63,
+            65
+          ],
+          "kind": "text",
+          "score": 4.5779,
+          "relevant": false,
+          "text": "1.86 million volunteer hours since 2017, with more than 45,800 hours in 2022, representing a 49 percent growth in volunteering Link sustainability and diversity"
+        },
+        {
+          "firm": "VONTIER CORP",
+          "firm_id": "036203",
+          "sha256": "ee04d76009d2",
+          "pages": [
+            5,
+            5
+          ],
+          "kind": "text",
+          "score": 0.8906,
+          "relevant": false,
+          "text": "B on first submission to CDP’s Climate Change disclosure, scoring in the top 30% of all participants Silver Ecovadis sustainability rating 100% on Human Rights "
+        },
+        {
+          "firm": "VONTIER CORP",
+          "firm_id": "036203",
+          "sha256": "ee04d76009d2",
+          "pages": [
+            56,
+            57
+          ],
+          "kind": "text",
+          "score": 0.0996,
+          "relevant": false,
+          "text": "207-1 Approach to tax Taxes are discussed throughout the 2022 Form 10-K, however core pages are p. 29, 36, 52-53, 71-74. Wherever we operate, we comply with app"
+        },
+        {
+          "firm": "LEAR CORP",
+          "firm_id": "016477",
+          "sha256": "8aa6742683ef",
+          "pages": [
+            42,
+            43
+          ],
+          "kind": "text",
+          "score": -1.3216,
+          "relevant": false,
+          "text": "Green Star Award Presented in Thailand For the second consecutive year, Lear’s facility in Rayong earned a Green Star Award from the Industrial Estate Authority"
+        },
+        {
+          "firm": "VONTIER CORP",
+          "firm_id": "036203",
+          "sha256": "ee04d76009d2",
+          "pages": [
+            55,
+            56
+          ],
+          "kind": "text",
+          "score": -1.5456,
+          "relevant": false,
+          "text": "Freedom of Association and Collective Bargaining (407), Child Labor (408), Forced Compulsory Labor (409), Security Practices (410), Local Communities (413), Pub"
+        },
+        {
+          "firm": "HOSTESS BRANDS INC",
+          "firm_id": "025424",
+          "sha256": "f7d9f855c583",
+          "pages": [
+            29,
+            30
+          ],
+          "kind": "text",
+          "score": -2.8031,
+          "relevant": false,
+          "text": "In 2022, Hostess Brands continued its positive trend across our CDP scores. In climate and water, we were above the North American industry average* for a secon"
+        },
+        {
+          "firm": "HOSTESS BRANDS INC",
+          "firm_id": "025424",
+          "sha256": "f7d9f855c583",
+          "pages": [
+            43,
+            43
+          ],
+          "kind": "table",
+          "score": -3.0677,
+          "relevant": false,
+          "text": "|Core Element|Recommended Disclosures|Reference| |---|---|---| |**Governance**|Describe the Board’s oversight of climate-related risks and opportunities.|CDP Cl"
+        },
+        {
+          "firm": "CALERES INC",
+          "firm_id": "002436",
+          "sha256": "ac5f4059db0d",
+          "pages": [
+            50,
+            51
+          ],
+          "kind": "text",
+          "score": -3.1636,
+          "relevant": false,
+          "text": "Metrics Company Response Governance a) Describe the Board’s oversight of climate-related risks and opportunities. Caleres 2023 CDP Climate Change Disclosure (C1"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "lex-11",
+      "type": "lexical",
+      "query": "How did the Inflation Reduction Act change Enphase's manufacturing footprint?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 13468.211208004504,
+      "expected": [
+        {
+          "firm_id": "187450",
+          "sha256": "0015cd73bd29",
+          "pages": [
+            4,
+            69
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "ENPHASE ENERGY INC",
+          "firm_id": "187450",
+          "sha256": "0015cd73bd29",
+          "pages": [
+            69,
+            69
+          ],
+          "kind": "text",
+          "score": 3.4223,
+          "relevant": true,
+          "text": "(IRA) was signed into law in 2022 and enabled Enphase to begin manufacturing in the United States, bring back high-technology jobs and help advance the country’"
+        },
+        {
+          "firm": "ENPHASE ENERGY INC",
+          "firm_id": "187450",
+          "sha256": "0015cd73bd29",
+          "pages": [
+            4,
+            4
+          ],
+          "kind": "text",
+          "score": -0.1419,
+          "relevant": true,
+          "text": "a challenging year as our industry suffered through a period of slowdown in overall demand, primarily due to high interest rates in the United States and Califo"
+        },
+        {
+          "firm": "ENPHASE ENERGY INC",
+          "firm_id": "187450",
+          "sha256": "0015cd73bd29",
+          "pages": [
+            100,
+            100
+          ],
+          "kind": "text",
+          "score": -2.4682,
+          "relevant": false,
+          "text": "Non-GAAP income tax adjustment. This item represents the amount adjusted to Enphase Energy’s GAAP tax provision or benefit to present the non-GAAP tax amount ba"
+        },
+        {
+          "firm": "INSULET CORP",
+          "firm_id": "177227",
+          "sha256": "7b522d0a4020",
+          "pages": [
+            44,
+            45
+          ],
+          "kind": "text",
+          "score": -7.3431,
+          "relevant": false,
+          "text": "production processes, we identify ways to minimize raw materials used in the development and production of Omnipod. In 2023, we instituted manufacturing process"
+        },
+        {
+          "firm": "INGEVITY CORP",
+          "firm_id": "027119",
+          "sha256": "b183b794ccea",
+          "pages": [
+            37,
+            39
+          ],
+          "kind": "text",
+          "score": -8.2364,
+          "relevant": false,
+          "text": "processes that reduced wastewater discharge by 10 million gallons, or 13%, from 2022 to 2023. STEWARDSHIP AROUND THE WORLD Our efforts to purify, protect and en"
+        },
+        {
+          "firm": "OWENS CORNING",
+          "firm_id": "008214",
+          "sha256": "fa086a2e8dc5",
+          "pages": [
+            255,
+            255
+          ],
+          "kind": "text",
+          "score": -8.5402,
+          "relevant": false,
+          "text": " Scope 2 include indirect emissions from the generation of purchased energy. A 30% reduction in absolute Scope 3 emissions, compared to the base year of 2018. "
+        },
+        {
+          "firm": "ADIENT PLC",
+          "firm_id": "027333",
+          "sha256": "ed027a3bfd27",
+          "pages": [
+            24,
+            25
+          ],
+          "kind": "text",
+          "score": -8.6743,
+          "relevant": false,
+          "text": "We recognize the importance of protecting our planet’s air and water quality, preserving forests and biodiversity, and taking steps to reduce greenhouse gas emi"
+        },
+        {
+          "firm": "OWENS CORNING",
+          "firm_id": "008214",
+          "sha256": "fa086a2e8dc5",
+          "pages": [
+            38,
+            40
+          ],
+          "kind": "text",
+          "score": -9.1842,
+          "relevant": false,
+          "text": "(cubic meters normalized by revenue, in millions) 6% REDUCTION 18% REDUCTION 22% REDUCTION 33% REDUCTION 41% REDUCTION AIR QUALITY MANAGEMENT › Progress Toward "
+        },
+        {
+          "firm": "CLEVELAND-CLIFFS INC",
+          "firm_id": "003107",
+          "sha256": "7810ff8b5945",
+          "pages": [
+            39,
+            39
+          ],
+          "kind": "text",
+          "score": -9.2857,
+          "relevant": false,
+          "text": "Base Year Cleveland-Cliffs Inc. measures progress toward our GHG emissions reduction goal against a base year of 2017. The base year of 2017 was chosen, as this"
+        },
+        {
+          "firm": "TRANE TECHNOLOGIES PLC",
+          "firm_id": "005959",
+          "sha256": "d609b274d265",
+          "pages": [
+            19,
+            19
+          ],
+          "kind": "text",
+          "score": -9.567,
+          "relevant": false,
+          "text": "customer emissions, we are reducing our Scope 1 and 2 emissions generated from our operations by implementing electrification and efficiency solutions across ou"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "lex-12",
+      "type": "lexical",
+      "query": "JPMorgan Carbon Compass methodology reconciliation with PCAF financed emissions",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 0.3333333333333333,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 13198.810790898278,
+      "expected": [
+        {
+          "firm_id": "002968",
+          "sha256": "1e50d70500c5",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "JPMORGAN CHASE & CO",
+          "firm_id": "002968",
+          "sha256": "1e50d70500c5",
+          "pages": [
+            32,
+            32
+          ],
+          "kind": "text",
+          "score": 5.6315,
+          "relevant": false,
+          "text": "our calculated absolute fnanced and facilitated emissions to correlate with real-world emissions performance, we have also disclosed a version of this metric al"
+        },
+        {
+          "firm": "JPMORGAN CHASE & CO",
+          "firm_id": "002968",
+          "sha256": "1e50d70500c5",
+          "pages": [
+            32,
+            32
+          ],
+          "kind": "text",
+          "score": 5.5488,
+          "relevant": false,
+          "text": "Balancing Environmental, Social and Economic Needs › Key Milestones For more information on our approach, see the Absolute Financed Emissions section in our Car"
+        },
+        {
+          "firm": "JPMORGAN CHASE & CO",
+          "firm_id": "002968",
+          "sha256": "1e50d70500c5",
+          "pages": [
+            18,
+            19
+          ],
+          "kind": "text",
+          "score": 5.1252,
+          "relevant": true,
+          "text": "stakeholders that feature senior, ESG-focused executives. In addition, we respond to select surveys and specifc information requests, and engage with portfolio "
+        },
+        {
+          "firm": "FIFTH THIRD BANCORP",
+          "firm_id": "004640",
+          "sha256": "b4aaa48d3531",
+          "pages": [
+            99,
+            99
+          ],
+          "kind": "text",
+          "score": 2.4593,
+          "relevant": false,
+          "text": "This Standard aligns with the GHG Protocol and conforms to requirements of the Corporate Value Chain (Scope 3) Accounting and Reporting Standard from the World "
+        },
+        {
+          "firm": "CAPITAL ONE FINANCIAL CORP",
+          "firm_id": "030990",
+          "sha256": "5dcdcc398ee4",
+          "pages": [
+            18,
+            19
+          ],
+          "kind": "text",
+          "score": 2.3716,
+          "relevant": false,
+          "text": "This is especially true in many of the middle market segments and customers where our Commercial Bank has significant focus. To support our measurement efforts,"
+        },
+        {
+          "firm": "FIFTH THIRD BANCORP",
+          "firm_id": "004640",
+          "sha256": "b4aaa48d3531",
+          "pages": [
+            98,
+            99
+          ],
+          "kind": "text",
+          "score": 1.6715,
+          "relevant": false,
+          "text": "Operational Emissions Reduction8 5 Prepared in accordance with the “World Resources Institute/World Business Council for Sustainable Development Greenhouse Gas "
+        },
+        {
+          "firm": "CITIZENS FINANCIAL GROUP INC",
+          "firm_id": "021825",
+          "sha256": "b59e14184a19",
+          "pages": [
+            24,
+            25
+          ],
+          "kind": "text",
+          "score": -4.634,
+          "relevant": false,
+          "text": "Results of our most recent assessment are summarized in a portfolio risk heat map available in our 2024 Climate Report. The outcome of this analysis is useful f"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            23,
+            23
+          ],
+          "kind": "text",
+          "score": -4.7635,
+          "relevant": false,
+          "text": "(d) Prior to 2023, we included Kinder Morgan Treating business leased assets, where we are the lessor and are responsible for the air permit requirements, in ou"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            12,
+            13
+          ],
+          "kind": "text",
+          "score": -5.1991,
+          "relevant": false,
+          "text": "Learn more about our transition to carbon-free energy * Million metric tons carbon dioxide equivalent. † Scope 2 and 3 carbon emissions are calculated using a m"
+        },
+        {
+          "firm": "FIFTH THIRD BANCORP",
+          "firm_id": "004640",
+          "sha256": "b4aaa48d3531",
+          "pages": [
+            102,
+            102
+          ],
+          "kind": "text",
+          "score": -5.7078,
+          "relevant": false,
+          "text": "As an organization, we are now offsetting all of our operational GHG emissions, which includes emissions related to all of our buildings (including data centers"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "sem-02",
+      "type": "semantic",
+      "query": "Which rendering company's joint venture was the biggest maker of renewable diesel in 2023 and is adding jet fuel output?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 14109.840166987851,
+      "expected": [
+        {
+          "firm_id": "030651",
+          "sha256": "d088b59fac1a",
+          "pages": [
+            3,
+            5
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "DARLING INGREDIENTS INC",
+          "firm_id": "030651",
+          "sha256": "d088b59fac1a",
+          "pages": [
+            17,
+            18
+          ],
+          "kind": "text",
+          "score": 3.3685,
+          "relevant": false,
+          "text": "Diamond Green Diesel In 2011, Darling partnered with Valero Energy on a 50/50 joint venture—Diamond Green Diesel (DGD). With plants in Norco, Louisiana, and Por"
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            22,
+            23
+          ],
+          "kind": "text",
+          "score": 0.3187,
+          "relevant": false,
+          "text": "We distributed our renewable diesel from El Segundo to limited suppliers and retailers in California. We are developing renewable natural gas (RNG) projects tha"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            16,
+            16
+          ],
+          "kind": "text",
+          "score": -0.1227,
+          "relevant": false,
+          "text": "In 2023, we piloted the use of hydrogen fuel cell vehicles (FCVs) in Europe and Japan. These initiatives will provide us with more information about the right F"
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            14,
+            15
+          ],
+          "kind": "text",
+          "score": -0.7168,
+          "relevant": false,
+          "text": "Aligning Our Capital Investments With Our Net Zero Pathway A significant portion of American’s capital spending — from the billions of dollars we have invested "
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            22,
+            22
+          ],
+          "kind": "text",
+          "score": -0.7581,
+          "relevant": false,
+          "text": "new energies building businesses to help reduce the carbon emissions of major industries and hard-to-abate sectors our approach We aim to help customers meet th"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            19,
+            19
+          ],
+          "kind": "text",
+          "score": -1.0844,
+          "relevant": false,
+          "text": "In 2023, AWS started transitioning to hydrotreated vegetable oil (HVO) to power backup generators at its data centers in the U.S. and Europe. HVO is a type of r"
+        },
+        {
+          "firm": "HP INC",
+          "firm_id": "005606",
+          "sha256": "f6b79c9bfc36",
+          "pages": [
+            30,
+            31
+          ],
+          "kind": "text",
+          "score": -1.0893,
+          "relevant": false,
+          "text": "Learn more about how we are reducing GHG emissions across our value chain in Supply chain and Product use. Stationary combustion (natural gas and diesel) 126,48"
+        },
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            29,
+            30
+          ],
+          "kind": "text",
+          "score": -1.1683,
+          "relevant": false,
+          "text": "Expected emission reductions from these investments are shown below, with a goal of achieving not only low-carbon ethanol but potentially net-zero ethanol. SAF:"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            26,
+            26
+          ],
+          "kind": "text",
+          "score": -1.7843,
+          "relevant": false,
+          "text": "Collectively, these projects represent 28 gigawatts (GW) of renewable energy capacity, making Amazon the world’s largest corporate purchaser of renewable energy"
+        },
+        {
+          "firm": "KNIFE RIVER CORP",
+          "firm_id": "042950",
+          "sha256": "3996a7ef4e3f",
+          "pages": [
+            18,
+            18
+          ],
+          "kind": "text",
+          "score": -1.8155,
+          "relevant": false,
+          "text": "Engine performance, engine maintenance and fuel efficiency results have been positive. Renewable diesel accounted for approximately 27% of the company’s total d"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "sem-03",
+      "type": "semantic",
+      "query": "How much less fuel does moving freight by train use compared with long-haul trucking?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 0.3333333333333333,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 14130.683415802196,
+      "expected": [
+        {
+          "firm_id": "002574",
+          "sha256": "1fd59adde605",
+          "pages": [
+            7,
+            24
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            35,
+            35
+          ],
+          "kind": "text",
+          "score": -0.674,
+          "relevant": false,
+          "text": "Energy Use and Efficiency › Lean Product Transport Green Plains benefits from the bulk product transport used in our industry and its comparatively small carbon"
+        },
+        {
+          "firm": "KNIFE RIVER CORP",
+          "firm_id": "042950",
+          "sha256": "3996a7ef4e3f",
+          "pages": [
+            18,
+            18
+          ],
+          "kind": "text",
+          "score": -1.6606,
+          "relevant": false,
+          "text": "Engine performance, engine maintenance and fuel efficiency results have been positive. Renewable diesel accounted for approximately 27% of the company’s total d"
+        },
+        {
+          "firm": "CSX CORP",
+          "firm_id": "002574",
+          "sha256": "1fd59adde605",
+          "pages": [
+            24,
+            24
+          ],
+          "kind": "text",
+          "score": -1.7934,
+          "relevant": true,
+          "text": "Previously, CSX faced congestion issues due to multiple touchpoints for inbound potash and outbound urea cars, particularly during peak fertilizer seasons. To a"
+        },
+        {
+          "firm": "TRANE TECHNOLOGIES PLC",
+          "firm_id": "005959",
+          "sha256": "d609b274d265",
+          "pages": [
+            89,
+            89
+          ],
+          "kind": "text",
+          "score": -1.7965,
+          "relevant": false,
+          "text": "Trane Technologies finds opportunities to optimize our logistics, reduce our carbon footprint and cycle time, improve labor conditions and increase transparency"
+        },
+        {
+          "firm": "CSX CORP",
+          "firm_id": "002574",
+          "sha256": "1fd59adde605",
+          "pages": [
+            51,
+            51
+          ],
+          "kind": "text",
+          "score": -1.8596,
+          "relevant": false,
+          "text": "This new feature is expected to help us reduce an additional 4.9 million gallons of fuel per year. As of early 2024, we are continuing to work with the FRA to t"
+        },
+        {
+          "firm": "POST HOLDINGS INC",
+          "firm_id": "170527",
+          "sha256": "d249a2ef1bc3",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": -2.1551,
+          "relevant": false,
+          "text": "The vehicles have modern technology that allows for increased energy efficiency and enhanced safety. For fiscal year 2023, the private fleet statistics were: Fu"
+        },
+        {
+          "firm": "GREENBRIER COS INC (THE)",
+          "firm_id": "030463",
+          "sha256": "d932d5dd4dbe",
+          "pages": [
+            12,
+            12
+          ],
+          "kind": "text",
+          "score": -3.0366,
+          "relevant": false,
+          "text": "Greenbrier and the broader rail industry are part of the long-term solution to this challenge. Economy Safety Environment Rail is among the most sustainable way"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            16,
+            16
+          ],
+          "kind": "text",
+          "score": -4.0829,
+          "relevant": false,
+          "text": "In 2023, we piloted the use of hydrogen fuel cell vehicles (FCVs) in Europe and Japan. These initiatives will provide us with more information about the right F"
+        },
+        {
+          "firm": "CSX CORP",
+          "firm_id": "002574",
+          "sha256": "1fd59adde605",
+          "pages": [
+            7,
+            8
+          ],
+          "kind": "text",
+          "score": -4.1308,
+          "relevant": true,
+          "text": "and new service offerings, CSX added to a robust operating foundation that will support future business growth by accelerating highway-to-rail freight conversio"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            15,
+            15
+          ],
+          "kind": "text",
+          "score": -5.0366,
+          "relevant": false,
+          "text": "sector, which is why we are sourcing lower-carbon aviation fuels such as sustainable aviation fuel (SAF) and using SAF credits to reduce our own airfreight emis"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "sem-05",
+      "type": "semantic",
+      "query": "How much fermentation CO2 does a corn ethanol producer expect to sequester each year once its plants are linked to storage?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 14434.67341689393,
+      "expected": [
+        {
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            39,
+            40
+          ],
+          "kind": "text",
+          "score": -3.2481,
+          "relevant": false,
+          "text": "Identifying Dependencies Each of our biorefineries uses on average approximately 31 million bushels of corn annually, and we rely on our strong relationships wi"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            109,
+            109
+          ],
+          "kind": "text",
+          "score": -4.2923,
+          "relevant": false,
+          "text": "Responsibly Sourced Natural Gas Responsibly sourced natural gas, or certified natural gas, is conventional natural gas that has been certified as having met cer"
+        },
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            27,
+            28
+          ],
+          "kind": "text",
+          "score": -4.8501,
+          "relevant": false,
+          "text": "By extracting additional yield from fiber, we create more value with the same kernel of corn. We also recognize that there may be some unexpected outcomes in a "
+        },
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            27,
+            28
+          ],
+          "kind": "text",
+          "score": -5.1714,
+          "relevant": false,
+          "text": "https://iopscience.iop.org/article/10.1088/1748-9326/ abde08/pdf Carbon Reduction Strategy We continue to adapt our carbon reduction strategy as the viability a"
+        },
+        {
+          "firm": "POTLATCHDELTIC CORP",
+          "firm_id": "008692",
+          "sha256": "570c97427b65",
+          "pages": [
+            53,
+            54
+          ],
+          "kind": "text",
+          "score": -7.3009,
+          "relevant": false,
+          "text": "LAND-BASED REMOVALS › STORED IN PRODUCTS approximately 1.0 million metric tons CO2e over the next 100 years. Our wood products facilities sold approximately 1.7"
+        },
+        {
+          "firm": "POTLATCHDELTIC CORP",
+          "firm_id": "008692",
+          "sha256": "570c97427b65",
+          "pages": [
+            109,
+            109
+          ],
+          "kind": "table",
+          "score": -8.4406,
+          "relevant": false,
+          "text": "|Carbon Removal and Storage 1, 2 As of December 31|| |---|---| |**2022**|**20213**| |_(Metric Tons CO2e)_ **Land Based** **Scope 1** Net Change in Our Timberlan"
+        },
+        {
+          "firm": "OWENS CORNING",
+          "firm_id": "008214",
+          "sha256": "fa086a2e8dc5",
+          "pages": [
+            276,
+            276
+          ],
+          "kind": "text",
+          "score": -8.6303,
+          "relevant": false,
+          "text": "The other converts scrap/damaged rolls by splicing them, removing quality defects, and telescoping them, so they can be used for roofing applications in areas w"
+        },
+        {
+          "firm": "HERSHEY CO",
+          "firm_id": "005597",
+          "sha256": "9bb27a3f0f70",
+          "pages": [
+            49,
+            50
+          ],
+          "kind": "text",
+          "score": -8.9662,
+          "relevant": false,
+          "text": "The EPA and Hershey have each committed $1 million to extend the range of climate-resilient practices and number of participating Land O’Lakes-member farms. In "
+        },
+        {
+          "firm": "CORTEVA INC",
+          "firm_id": "035168",
+          "sha256": "605f648c7fdf",
+          "pages": [
+            34,
+            34
+          ],
+          "kind": "table",
+          "score": -9.0105,
+          "relevant": false,
+          "text": "||Scope 1 and 2 Operational emissions|Scope 3 Upstream & downstream emissions| |---|---|---| |**Total** **emissions**|**932,000** **CO2-eq MT/year**|**6,190,000"
+        },
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            64,
+            64
+          ],
+          "kind": "table",
+          "score": -9.1368,
+          "relevant": false,
+          "text": "|Ref. No.|Refer to the “Definitions” column for more information on each metric.|2021|2022|2023 Current Year|Definitions| |---|---|---|---|---|---| ||||||All me"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "sem-06",
+      "type": "semantic",
+      "query": "What levers is the West Coast airline counting on to reach its 2040 climate goal?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 15074.555625207722,
+      "expected": [
+        {
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            22,
+            22
+          ],
+          "kind": "text",
+          "score": -0.1432,
+          "relevant": false,
+          "text": "Combining our business plans and insights from our progress to date with data-informed assumptions about future technology availability, we developed a projecte"
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            67,
+            68
+          ],
+          "kind": "text",
+          "score": -0.4025,
+          "relevant": false,
+          "text": "targets depends on a number of factors outside our control, including for example the work of engine and airframe manufacturers, SAF producers and other industr"
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            12,
+            13
+          ],
+          "kind": "text",
+          "score": -0.4143,
+          "relevant": false,
+          "text": "It is based on American’s current estimates about the role of key levers in reducing our GHG emissions between now and 2050. The pathway includes assumptions ab"
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            11,
+            12
+          ],
+          "kind": "text",
+          "score": -1.5884,
+          "relevant": false,
+          "text": "Our aim is to achieve net zero GHG emissions by 2050. To drive progress, we have set an intermediate target to reduce GHG emissions intensity by 45% by 2035, re"
+        },
+        {
+          "firm": "GOODYEAR TIRE & RUBBER CO",
+          "firm_id": "005234",
+          "sha256": "4fec7b27cbe1",
+          "pages": [
+            21,
+            21
+          ],
+          "kind": "text",
+          "score": -4.2226,
+          "relevant": false,
+          "text": "In December 2021, we announced our climate ambition, which includes our goal to reach net-zero Scope 1, 2 and certain Scope 3 greenhouse gas emissions by 2050, "
+        },
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            20,
+            21
+          ],
+          "kind": "text",
+          "score": -4.9946,
+          "relevant": false,
+          "text": "GOAL Reduce ground service equipment (GSE) fleet emissions average by 50% per unit PROGRESS IN 2023 1.52 g per bhp-hr and 14.6% improvement from baseline. Suppl"
+        },
+        {
+          "firm": "CSX CORP",
+          "firm_id": "002574",
+          "sha256": "1fd59adde605",
+          "pages": [
+            46,
+            46
+          ],
+          "kind": "text",
+          "score": -5.906,
+          "relevant": false,
+          "text": "This target was set based on the best levers available at the time. However, as new technologies and innovations emerge, new and promising levers are available "
+        },
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            23,
+            25
+          ],
+          "kind": "text",
+          "score": -5.9361,
+          "relevant": false,
+          "text": "This innovation not only enhances safety, but also streamlines operations, resulting in reduced fuel consumption and shortened flight durations. In 2023 alone, "
+        },
+        {
+          "firm": "ENERSYS",
+          "firm_id": "160893",
+          "sha256": "a87370ce3ff6",
+          "pages": [
+            58,
+            58
+          ],
+          "kind": "table",
+          "score": -5.9404,
+          "relevant": false,
+          "text": "||| |---|---| |E1-2: POLICIES RELATED TO CLIMATE CHANGE MITIGATION AND ADAPTATION|| |20-22|EnerSys’ Climate Change Policyoutlines our processes, commitments and"
+        },
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            18,
+            18
+          ],
+          "kind": "text",
+          "score": -6.3533,
+          "relevant": false,
+          "text": "Therefore, Cummins does not foresee modifying the 2030 goals in PLANET 2050 at this time. Two of the 2030 goals in PLANET 2050 align with the Science Based Targ"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "sem-07",
+      "type": "semantic",
+      "query": "Which Pacific container carrier is refitting ships to burn liquefied gas, and how much have its vessel emissions fallen?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 0.5,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 18257.127167191356,
+      "expected": [
+        {
+          "firm_id": "001254",
+          "sha256": "7ee63cb3354f",
+          "pages": [
+            4,
+            13
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "MATSON INC",
+          "firm_id": "001254",
+          "sha256": "7ee63cb3354f",
+          "pages": [
+            15,
+            16
+          ],
+          "kind": "text",
+          "score": -3.7339,
+          "relevant": false,
+          "text": "New vessel construction $1B investment in three new LNG-ready Aloha Class vessels with state-of-the-art environmental features (deliveries expected at end of 20"
+        },
+        {
+          "firm": "MATSON INC",
+          "firm_id": "001254",
+          "sha256": "7ee63cb3354f",
+          "pages": [
+            4,
+            4
+          ],
+          "kind": "text",
+          "score": -3.8375,
+          "relevant": true,
+          "text": " Completed the installation of liquified natural gas (“LNG”) tanks and equipment aboard Daniel K. Inouye, began re-engining work on Manukai, and continued plan"
+        },
+        {
+          "firm": "MATSON INC",
+          "firm_id": "001254",
+          "sha256": "7ee63cb3354f",
+          "pages": [
+            21,
+            22
+          ],
+          "kind": "text",
+          "score": -4.061,
+          "relevant": false,
+          "text": "All GHG emissions figures have been rounded to the nearest hundred. \u0007A change in methodology resulted in shifting well-to-tank emissions from chartered vessels "
+        },
+        {
+          "firm": "BAKER HUGHES CO",
+          "firm_id": "032106",
+          "sha256": "39d26d3db724",
+          "pages": [
+            71,
+            71
+          ],
+          "kind": "text",
+          "score": -4.9375,
+          "relevant": false,
+          "text": "Integrated Solutions and Pressure Pumping services activity within our Completion, Interventions and Measurement business increased, serving more operational ri"
+        },
+        {
+          "firm": "CARRIER GLOBAL CORP",
+          "firm_id": "036191",
+          "sha256": "f9f1d048e76e",
+          "pages": [
+            10,
+            10
+          ],
+          "kind": "text",
+          "score": -6.3352,
+          "relevant": false,
+          "text": "Near- and long-term goals addressing Carrier’s Scope 1, 2 and 3 emissions will be developed, published and verified in accordance with the Science Based Targets"
+        },
+        {
+          "firm": "CARRIER GLOBAL CORP",
+          "firm_id": "036191",
+          "sha256": "f9f1d048e76e",
+          "pages": [
+            24,
+            24
+          ],
+          "kind": "text",
+          "score": -7.1847,
+          "relevant": false,
+          "text": "Refrigerant Management: Within manufacturing, refrigerant leakage accounts for 36% of our overall Scope 1 GHG emissions. Carrier continues to mitigate refrigera"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            23,
+            23
+          ],
+          "kind": "text",
+          "score": -7.3951,
+          "relevant": false,
+          "text": "(a) GHG emission calculations generally conform to the World Resources Institute’s Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard, and E"
+        },
+        {
+          "firm": "CARRIER GLOBAL CORP",
+          "firm_id": "036191",
+          "sha256": "f9f1d048e76e",
+          "pages": [
+            23,
+            24
+          ],
+          "kind": "text",
+          "score": -7.4257,
+          "relevant": false,
+          "text": "In 2022, our Scope 1 and 2 operational GHG emissions decreased by 51,258 metric tons of carbon dioxide equivalent (tCO2e) compared with 2021, primarily due to t"
+        },
+        {
+          "firm": "COTY INC",
+          "firm_id": "012151",
+          "sha256": "aa3514d25f1f",
+          "pages": [
+            8,
+            9
+          ],
+          "kind": "text",
+          "score": -7.5055,
+          "relevant": false,
+          "text": "In FY23, we initiated a three-year glide path focused on reducing and avoiding air freight. For land-based shipments, we have improved vehicle occupancy rates a"
+        },
+        {
+          "firm": "CALLON PETROLEUM CO/DE",
+          "firm_id": "015060",
+          "sha256": "18edcbf5d1c2",
+          "pages": [
+            72,
+            72
+          ],
+          "kind": "table",
+          "score": -7.9546,
+          "relevant": false,
+          "text": "|TOPIC|METRIC|2022| |---|---|---| |Greenhouse Gas Emissions|Scope 1 GHG Emissions (Metric tons CO2e)|824,919| |Greenhouse Gas Emissions|Scope 1 GHG Intensity Sc"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "sem-11",
+      "type": "semantic",
+      "query": "Which lithium producer is working with a mining equipment maker to run a North Carolina mine with zero net emissions?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 19833.324417006224,
+      "expected": [
+        {
+          "firm_id": "029751",
+          "sha256": "d2b288eeaf84",
+          "pages": [
+            77
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "ALBEMARLE CORP",
+          "firm_id": "029751",
+          "sha256": "d2b288eeaf84",
+          "pages": [
+            77,
+            77
+          ],
+          "kind": "table",
+          "score": 1.871,
+          "relevant": true,
+          "text": "|Who We Are Corporate Governance Sustainability at Albemarle Natural Resource Management People, Workplace & Community Sustainable Value Creation Performance Da"
+        },
+        {
+          "firm": "ALBEMARLE CORP",
+          "firm_id": "029751",
+          "sha256": "d2b288eeaf84",
+          "pages": [
+            62,
+            62
+          ],
+          "kind": "text",
+          "score": 0.7919,
+          "relevant": false,
+          "text": "IRMA In 2023, Albemarle’s Salar de Atacama site was the first lithium producer and only the third mine site globally to complete an independent audit and have t"
+        },
+        {
+          "firm": "ENERSYS",
+          "firm_id": "160893",
+          "sha256": "a87370ce3ff6",
+          "pages": [
+            13,
+            13
+          ],
+          "kind": "text",
+          "score": -2.2034,
+          "relevant": false,
+          "text": "By coupling fast charging with robust battery storage, EnerSys offers a complete energy system to power an evolving world. NEW VENTURES SOLUTIONS FOR ENERGY MAN"
+        },
+        {
+          "firm": "ALBEMARLE CORP",
+          "firm_id": "029751",
+          "sha256": "d2b288eeaf84",
+          "pages": [
+            63,
+            64
+          ],
+          "kind": "text",
+          "score": -2.4435,
+          "relevant": false,
+          "text": "DOE AND DOD GRANTS In 2022, Albemarle was awarded nearly $150 million from the US Department of Energy (DOE) as part of the first set of projects funded by the "
+        },
+        {
+          "firm": "HECLA MINING CO",
+          "firm_id": "005560",
+          "sha256": "b0decefbd348",
+          "pages": [
+            22,
+            22
+          ],
+          "kind": "text",
+          "score": -4.2684,
+          "relevant": false,
+          "text": "Hecla’s responsible mining practices have made it an industry leader in lowering our carbon footprint, as demonstrated by our industry-highest ratio of silver-e"
+        },
+        {
+          "firm": "ENERSYS",
+          "firm_id": "160893",
+          "sha256": "a87370ce3ff6",
+          "pages": [
+            13,
+            13
+          ],
+          "kind": "text",
+          "score": -4.8707,
+          "relevant": false,
+          "text": "EnerSys recently secured a comprehensive incentive package through South Carolina and Greenville County valued at approximately $200 million, which includes a c"
+        },
+        {
+          "firm": "PEABODY ENERGY CORP",
+          "firm_id": "142460",
+          "sha256": "815fa7407861",
+          "pages": [
+            14,
+            16
+          ],
+          "kind": "text",
+          "score": -5.3382,
+          "relevant": false,
+          "text": "Louis. We acknowledge that Peabody has a responsibility to reduce our GHG emissions to fulfill our company ambition of achieving net-zero emissions by 2050. R3 "
+        },
+        {
+          "firm": "PROLOGIS INC",
+          "firm_id": "029984",
+          "sha256": "0219eeda9e64",
+          "pages": [
+            10,
+            10
+          ],
+          "kind": "text",
+          "score": -6.1304,
+          "relevant": false,
+          "text": "Scope 1 and 2 emissions represent approximately 0.2%—and Scope 3 emissions represent approximately 99.8%—of our total emissions. Detail on emissions performance"
+        },
+        {
+          "firm": "NORTHROP GRUMMAN CORP",
+          "firm_id": "007985",
+          "sha256": "75f71315ab9c",
+          "pages": [
+            55,
+            55
+          ],
+          "kind": "text",
+          "score": -6.1953,
+          "relevant": false,
+          "text": "Sourcing renewable electricity is an important component of our mission to achieve Net Zero operations by 2035. In 2023, we sourced 16% of electricity from rene"
+        },
+        {
+          "firm": "ROYAL GOLD INC",
+          "firm_id": "009273",
+          "sha256": "289ee8412161",
+          "pages": [
+            61,
+            62
+          ],
+          "kind": "text",
+          "score": -6.7133,
+          "relevant": false,
+          "text": "The GHG emissions connected to our portfolio (our Investment Emissions) are dominated by scope 1 emissions, which are associated with using fossil fuels to powe"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "sem-12",
+      "type": "semantic",
+      "query": "How much of the gas released in its underground mines does a steelmaking-coal producer collect instead of venting?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 0.5,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 19245.62337482348,
+      "expected": [
+        {
+          "firm_id": "030397",
+          "sha256": "45ef242c250c",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "WARRIOR MET COAL INC",
+          "firm_id": "030397",
+          "sha256": "45ef242c250c",
+          "pages": [
+            9,
+            9
+          ],
+          "kind": "text",
+          "score": -1.6405,
+          "relevant": false,
+          "text": "expelled from the mine to create safe working conditions. Extraction of methane is performed with degasification wells installed in advance of underground devel"
+        },
+        {
+          "firm": "WARRIOR MET COAL INC",
+          "firm_id": "030397",
+          "sha256": "45ef242c250c",
+          "pages": [
+            3,
+            3
+          ],
+          "kind": "text",
+          "score": -2.1046,
+          "relevant": true,
+          "text": "At Warrior Met Coal, Inc. we are fully committed to being a responsible corporate citizen to our employees, customers, communities, and other stakeholders. Oper"
+        },
+        {
+          "firm": "WARRIOR MET COAL INC",
+          "firm_id": "030397",
+          "sha256": "45ef242c250c",
+          "pages": [
+            6,
+            7
+          ],
+          "kind": "text",
+          "score": -2.9553,
+          "relevant": false,
+          "text": "Current Capacity Mine 4 + Mine 7 Combined reserves and resources for three mines 40+ Years Incidence Rate than national rate for underground mines 52% Lower 60%"
+        },
+        {
+          "firm": "ALAMO GROUP INC",
+          "firm_id": "027960",
+          "sha256": "fd250e57c16b",
+          "pages": [
+            19,
+            19
+          ],
+          "kind": "text",
+          "score": -3.1342,
+          "relevant": false,
+          "text": "One of the largest GHG footprints in our upstream supply chain is the production of steel. Primary steel making in an integrated blast-basic oxygen furnace, inc"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            112,
+            112
+          ],
+          "kind": "text",
+          "score": -3.4025,
+          "relevant": false,
+          "text": "Our Snyder Gas Plant captures CO2 from produced gas streams and re-injects it into producing reservoirs for EOR. Processing the produced gas and capturing CO2 h"
+        },
+        {
+          "firm": "WORTHINGTON INDUSTRIES",
+          "firm_id": "011600",
+          "sha256": "506ff9a0561f",
+          "pages": [
+            88,
+            88
+          ],
+          "kind": "table",
+          "score": -6.6022,
+          "relevant": false,
+          "text": "|SASB Topic|Accounting Metric|Code|Section Reference| |---|---|---|---| |**Greenhouse Gas Emissions**|Gross global Scope 1 emissions, percentage covered under e"
+        },
+        {
+          "firm": "GRAFTECH INTERNATIONAL LTD",
+          "firm_id": "061153",
+          "sha256": "9983b5f523ff",
+          "pages": [
+            8,
+            8
+          ],
+          "kind": "text",
+          "score": -6.8742,
+          "relevant": false,
+          "text": "Our graphite electrodes are sold to customers around the world who use it to produce EAF steel. Coal Tar Pitch Coal tar pitch is a by-product of coking metallur"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            139,
+            139
+          ],
+          "kind": "text",
+          "score": -7.1778,
+          "relevant": false,
+          "text": "(i) Process emissions include emissions from equipment used to process gas, including, but not limited to, dehydration units and gas sweetening units. (j) Other"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            40,
+            40
+          ],
+          "kind": "text",
+          "score": -7.2174,
+          "relevant": false,
+          "text": "sequester those emissions in an environmentally friendly and economically beneficial way. In the meantime, we will continue to focus on further reducing methane"
+        },
+        {
+          "firm": "CLEVELAND-CLIFFS INC",
+          "firm_id": "003107",
+          "sha256": "7810ff8b5945",
+          "pages": [
+            36,
+            36
+          ],
+          "kind": "text",
+          "score": -7.2726,
+          "relevant": false,
+          "text": "Environmental Performance › Energy Self-generated electricity 9,217,005 6,909,687 4,980,017 gigajoules Total fuel consumed 401,058,115 344,530,118 366,441,020 g"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tab-01",
+      "type": "table",
+      "query": "CSX direct Scope 1 GHG emissions in 2022",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr@10": 0.14285714285714285,
+        "ndcg@10": 0.3333333333333333
+      },
+      "latency_ms": 41369.65495790355,
+      "expected": [
+        {
+          "firm_id": "002574",
+          "sha256": "1fd59adde605",
+          "pages": [
+            73
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "CSX CORP",
+          "firm_id": "002574",
+          "sha256": "1fd59adde605",
+          "pages": [
+            87,
+            87
+          ],
+          "kind": "text",
+          "score": 8.5225,
+          "relevant": false,
+          "text": "21. Inquiries handled by PSCC, CSX’s contact hub for non-emergency issues. In 2021, we made changes to our tracking process and now track the total amount of in"
+        },
+        {
+          "firm": "CSX CORP",
+          "firm_id": "002574",
+          "sha256": "1fd59adde605",
+          "pages": [
+            89,
+            89
+          ],
+          "kind": "text",
+          "score": 7.4366,
+          "relevant": false,
+          "text": "Jacobs performed a verification of CSX’s Fiscal Year 2023 GHG Emissions Inventory to determine if a reasonable level of assurance could be provided. CSX’s manag"
+        },
+        {
+          "firm": "COGNEX CORP",
+          "firm_id": "016188",
+          "sha256": "565d763fd0c0",
+          "pages": [
+            13,
+            13
+          ],
+          "kind": "text",
+          "score": 7.1718,
+          "relevant": false,
+          "text": "Scope 1 Scope 2 Total Energy data and estimated Scope 1 and 2 GHG emissions for Cognex’s facilities were aggregated and summarized above. These figures represen"
+        },
+        {
+          "firm": "VEECO INSTRUMENTS INC",
+          "firm_id": "011124",
+          "sha256": "fa75151af906",
+          "pages": [
+            60,
+            60
+          ],
+          "kind": "text",
+          "score": 7.0579,
+          "relevant": false,
+          "text": "Veeco Absolute Scope 1 & 2 Emissions Thousands of Metric Tons CO2e Scope 1 Scope 2 Scope 1: Natural Gas Boilers The GHG Protocol defines Scope 1 emissions as di"
+        },
+        {
+          "firm": "FRONTDOOR INC",
+          "firm_id": "033951",
+          "sha256": "28a1efb262e0",
+          "pages": [
+            34,
+            34
+          ],
+          "kind": "text",
+          "score": 6.8648,
+          "relevant": false,
+          "text": "Scope 1 emissions Scope 1 emissions are direct emissions from the combustion of fossil fuels at company-owned facilities and by company-owned vehicles. Our anal"
+        },
+        {
+          "firm": "ITT INC",
+          "firm_id": "005860",
+          "sha256": "336f7cd27467",
+          "pages": [
+            8,
+            9
+          ],
+          "kind": "text",
+          "score": 6.8401,
+          "relevant": false,
+          "text": "2021) GHG Indirect (Scope 2 Restated) GHG Direct (Scope 1 Restated) Adjustments to Previously Reported Emissions Energy Used Megawatt-hours Energy Indirect (Sco"
+        },
+        {
+          "firm": "CSX CORP",
+          "firm_id": "002574",
+          "sha256": "1fd59adde605",
+          "pages": [
+            73,
+            73
+          ],
+          "kind": "table",
+          "score": 6.6554,
+          "relevant": true,
+          "text": "|Data|Units|2021|2022|2023| |---|---|---|---|---| |**Greenhouse Gas Emissions**||||| |Direct (Scope 1) GHG emissions22|Metric tons CO2 Eq|3,956,081|4,080,649|4,"
+        },
+        {
+          "firm": "ADVANSIX INC",
+          "firm_id": "028070",
+          "sha256": "90642f6bb578",
+          "pages": [
+            63,
+            64
+          ],
+          "kind": "text",
+          "score": 6.6161,
+          "relevant": false,
+          "text": "AdvanSix is committed to reducing greenhouse gas (GHG) emissions throughout our operations and product lifecycles. We inventory our Scope 1 and Scope 2 GHG emis"
+        },
+        {
+          "firm": "GRAFTECH INTERNATIONAL LTD",
+          "firm_id": "061153",
+          "sha256": "9983b5f523ff",
+          "pages": [
+            6,
+            7
+          ],
+          "kind": "text",
+          "score": 6.5114,
+          "relevant": false,
+          "text": "Climate and Energy › Scope 1 and 2 GHG Emissions Intensity7, 8 (MTCO2e/MT production volume) Scope 1 Scope 2 6 \u0007Scope 1 GHG emissions are direct emissions from "
+        },
+        {
+          "firm": "HNI CORP",
+          "firm_id": "005690",
+          "sha256": "373bf7111bab",
+          "pages": [
+            51,
+            51
+          ],
+          "kind": "table",
+          "score": 6.4035,
+          "relevant": false,
+          "text": "|305-1|Direct (Scope 1) GHG emissions|2021 Scope 1 GHG emissions: 44,973 MTCO2e 2022 Scope 1 GHG emissions: 47,182 MTCO2e Please reference HNI’s annual CDP Clim"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tab-02",
+      "type": "table",
+      "query": "Murphy Oil operated Scope 1 emissions for 2022",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 26152.540625073016,
+      "expected": [
+        {
+          "firm_id": "007620",
+          "sha256": "530facbd386b",
+          "pages": [
+            21,
+            98
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "MURPHY OIL CORP",
+          "firm_id": "007620",
+          "sha256": "530facbd386b",
+          "pages": [
+            21,
+            21
+          ],
+          "kind": "table",
+          "score": 7.5329,
+          "relevant": true,
+          "text": "|GHG Emissions and GHG Emissions Intensity|20182|2019|2020|2021|2022| |---|---|---|---|---|---| |Scope 1 GHG EmissionsMetric Ton CO2e|2,174,224|1,219,971|1,002,"
+        },
+        {
+          "firm": "MURPHY OIL CORP",
+          "firm_id": "007620",
+          "sha256": "530facbd386b",
+          "pages": [
+            98,
+            98
+          ],
+          "kind": "table",
+          "score": 7.1356,
+          "relevant": true,
+          "text": "|Performance Data||||||| |---|---|---|---|---|---|---| ||**Units**|**2022**|**2021**|**2020**|**2019**|**2018**| |**Greenhouse Gas (GHG) Emissions**||||||| |Ope"
+        },
+        {
+          "firm": "MURPHY OIL CORP",
+          "firm_id": "007620",
+          "sha256": "530facbd386b",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": 6.9796,
+          "relevant": false,
+          "text": "Improving Our Emissions Performance We focus our efforts on reducing emissions generated from combustion sources and processes that emit predominantly methane. "
+        },
+        {
+          "firm": "ALAMO GROUP INC",
+          "firm_id": "027960",
+          "sha256": "fd250e57c16b",
+          "pages": [
+            16,
+            16
+          ],
+          "kind": "text",
+          "score": 4.9372,
+          "relevant": false,
+          "text": "Scope 1 greenhouse gas (GHG) emissions correlate highly with the consumption of energy other than electricity. Over 80% of our Scope 1 GHG emissions are the res"
+        },
+        {
+          "firm": "MGP INGREDIENTS INC",
+          "firm_id": "014891",
+          "sha256": "8942ed07c0c9",
+          "pages": [
+            12,
+            12
+          ],
+          "kind": "text",
+          "score": 4.478,
+          "relevant": false,
+          "text": "Scope 1 (Baseline Year) Scope 1 Scope 2 (Baseline Year) Scope 2 2022 was MGP’s baseline year for GHG emissions for its U.S.- based operations and MGP continues "
+        },
+        {
+          "firm": "TERADATA CORP",
+          "firm_id": "178310",
+          "sha256": "2a62605eef3b",
+          "pages": [
+            71,
+            72
+          ],
+          "kind": "text",
+          "score": 4.4066,
+          "relevant": false,
+          "text": "Carbon footprint We’ll keep engaging with all our real estate partners to source more granular data to improve our reporting process. We reported higher scope 1"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            31,
+            31
+          ],
+          "kind": "text",
+          "score": 4.091,
+          "relevant": false,
+          "text": "related MACC projects. kg CO2e/BOE PATH TO NEAR-ZERO BY 2030 1. Pneumatics elimination 2. Flare downtime minimization 3. Thief hatch management 4. Continued MAC"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            33,
+            34
+          ],
+          "kind": "text",
+          "score": 3.6054,
+          "relevant": false,
+          "text": "material assets. Engaging with non-operating partners and OGMP 2.0 members for industry-wide improvement in methane measurement and reporting. Flaring Performan"
+        },
+        {
+          "firm": "PEABODY ENERGY CORP",
+          "firm_id": "142460",
+          "sha256": "815fa7407861",
+          "pages": [
+            19,
+            20
+          ],
+          "kind": "text",
+          "score": 3.4883,
+          "relevant": false,
+          "text": "Air Emissions & Energy Use CO2e Emission Intensity (lb CO2-e/unit) Our first incremental target is to reduce our Scope 1 and Scope 2 GHG emissions by 15% by 202"
+        },
+        {
+          "firm": "EVERGY INC",
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            21,
+            21
+          ],
+          "kind": "text",
+          "score": 3.1628,
+          "relevant": false,
+          "text": "The table below summarizes Evergy’s 2022 scope 1, scope 2, and scope 3 emissions. These individual scope emissions represent several emissions sources that incl"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tab-03",
+      "type": "table",
+      "query": "Knife River Scope 1 emissions in 2023 compared with 2022",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 30860.902708023787,
+      "expected": [
+        {
+          "firm_id": "042950",
+          "sha256": "3996a7ef4e3f",
+          "pages": [
+            7,
+            47
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "KNIFE RIVER CORP",
+          "firm_id": "042950",
+          "sha256": "3996a7ef4e3f",
+          "pages": [
+            7,
+            8
+          ],
+          "kind": "text",
+          "score": 7.3177,
+          "relevant": true,
+          "text": "■ Evaluate corporatewide carbon emission intensity goals. With a baseline of scope 1 and scope 2 carbon emissions established in 2022 and 2023, we will evaluate"
+        },
+        {
+          "firm": "KNIFE RIVER CORP",
+          "firm_id": "042950",
+          "sha256": "3996a7ef4e3f",
+          "pages": [
+            7,
+            7
+          ],
+          "kind": "table",
+          "score": 6.7135,
+          "relevant": true,
+          "text": "|CO e Emissions 2|2023|2022| |---|---|---| |Scope 1|421,670 tons|454,456 tons| |Scope 2|49,836 tons|51,237 tons|"
+        },
+        {
+          "firm": "KNIFE RIVER CORP",
+          "firm_id": "042950",
+          "sha256": "3996a7ef4e3f",
+          "pages": [
+            17,
+            17
+          ],
+          "kind": "text",
+          "score": 5.7059,
+          "relevant": false,
+          "text": "At the end of 2023, the company did not have any on-road vehicles in its California fleet that were older than a 2010 model, putting Knife River on track to mee"
+        },
+        {
+          "firm": "AUTOLIV INC",
+          "firm_id": "064690",
+          "sha256": "d862ae9447dc",
+          "pages": [
+            60,
+            60
+          ],
+          "kind": "text",
+          "score": 5.2629,
+          "relevant": false,
+          "text": "Reduce absolute Scope 3 upstream emissions by 15% from a 2018 base year The Scope 1+2 SBT is 1.5°C aligned and has a baseline of 423 kton. 2023 Scope 1+2 emissi"
+        },
+        {
+          "firm": "VALARIS LTD",
+          "firm_id": "002270",
+          "sha256": "b9503bf25a1b",
+          "pages": [
+            14,
+            14
+          ],
+          "kind": "text",
+          "score": 5.036,
+          "relevant": false,
+          "text": "environmental stewardship for more information regarding our GHG accounting approach and organizational boundaries. Scope 1 emissions Our Scope 1 emissions in 2"
+        },
+        {
+          "firm": "MGP INGREDIENTS INC",
+          "firm_id": "014891",
+          "sha256": "8942ed07c0c9",
+          "pages": [
+            12,
+            12
+          ],
+          "kind": "text",
+          "score": 4.8252,
+          "relevant": false,
+          "text": "Scope 1 (Baseline Year) Scope 1 Scope 2 (Baseline Year) Scope 2 2022 was MGP’s baseline year for GHG emissions for its U.S.- based operations and MGP continues "
+        },
+        {
+          "firm": "TERADATA CORP",
+          "firm_id": "178310",
+          "sha256": "2a62605eef3b",
+          "pages": [
+            72,
+            72
+          ],
+          "kind": "text",
+          "score": 4.0352,
+          "relevant": false,
+          "text": "Location-based scope 2 emissions Our continued initiatives to reduce electricity consumption and optimize our physical footprint have further lowered our scope "
+        },
+        {
+          "firm": "TERADATA CORP",
+          "firm_id": "178310",
+          "sha256": "2a62605eef3b",
+          "pages": [
+            70,
+            70
+          ],
+          "kind": "text",
+          "score": 3.9349,
+          "relevant": false,
+          "text": "Carbon footprint GHG accounting improvements Scope 1 Reporting now includes estimated heating and cooling values for some leased facilities using conservative e"
+        },
+        {
+          "firm": "BAKER HUGHES CO",
+          "firm_id": "032106",
+          "sha256": "39d26d3db724",
+          "pages": [
+            181,
+            181
+          ],
+          "kind": "table",
+          "score": 3.7756,
+          "relevant": false,
+          "text": "|Metric|Key performance indicators|2019|20225|2023| |---|---|---|---|---| |**Greenhouse gas** **emissions** Reduction in scope 1 and scope 2 GHG emissions compa"
+        },
+        {
+          "firm": "BAKER HUGHES CO",
+          "firm_id": "032106",
+          "sha256": "39d26d3db724",
+          "pages": [
+            181,
+            181
+          ],
+          "kind": "table",
+          "score": 3.7756,
+          "relevant": false,
+          "text": "|Metric|Key performance indicators|2019|20225|2023| |---|---|---|---|---| |**Greenhouse gas** **emissions** Reduction in scope 1 and scope 2 GHG emissions compa"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tab-04",
+      "type": "table",
+      "query": "Cummins Scope 1 GHG emissions in 2022 (thousand metric tons CO2e)",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr@10": 0.125,
+        "ndcg@10": 0.31546487678572877
+      },
+      "latency_ms": 25119.005624903366,
+      "expected": [
+        {
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            30
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": 7.7451,
+          "relevant": false,
+          "text": "NOTE: Goal calculation uses market-based Scope 2 emissions. Cummins’ support for the expansion of a northwest Indiana windfarm contributed around 120,000 metric"
+        },
+        {
+          "firm": "VALARIS LTD",
+          "firm_id": "002270",
+          "sha256": "b9503bf25a1b",
+          "pages": [
+            14,
+            14
+          ],
+          "kind": "text",
+          "score": 7.0402,
+          "relevant": false,
+          "text": "environmental stewardship for more information regarding our GHG accounting approach and organizational boundaries. Scope 1 emissions Our Scope 1 emissions in 2"
+        },
+        {
+          "firm": "VEECO INSTRUMENTS INC",
+          "firm_id": "011124",
+          "sha256": "fa75151af906",
+          "pages": [
+            60,
+            60
+          ],
+          "kind": "text",
+          "score": 6.9431,
+          "relevant": false,
+          "text": "Veeco Absolute Scope 1 & 2 Emissions Thousands of Metric Tons CO2e Scope 1 Scope 2 Scope 1: Natural Gas Boilers The GHG Protocol defines Scope 1 emissions as di"
+        },
+        {
+          "firm": "POTLATCHDELTIC CORP",
+          "firm_id": "008692",
+          "sha256": "570c97427b65",
+          "pages": [
+            54,
+            55
+          ],
+          "kind": "text",
+          "score": 6.4727,
+          "relevant": false,
+          "text": "Scope 2 GHG Intensity (metric ton CO₂e per thousand board feet) Total Scope 1 & 2 GHG Intensity (metric ton CO₂e per thousand board feet) Scope 3 GHG Intensity "
+        },
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "table",
+          "score": 6.1523,
+          "relevant": false,
+          "text": "|GHG REDUCTION PROGRESS This table looks at the company’s progress toward the 2030 goal of reducing GHGs by 50% at company facilities in thousands of metric ton"
+        },
+        {
+          "firm": "ADVANSIX INC",
+          "firm_id": "028070",
+          "sha256": "90642f6bb578",
+          "pages": [
+            64,
+            65
+          ],
+          "kind": "text",
+          "score": 6.0878,
+          "relevant": false,
+          "text": "Summary of GHG Emissions in metric tons CO2e: Scope 1 2,450,592 2,354,162 2,134,476 2,308,767 2,171,485 2,180,433 Scope 2 203,473 183,606 167,382 172,347 179,64"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            122,
+            123
+          ],
+          "kind": "text",
+          "score": 6.0199,
+          "relevant": false,
+          "text": "This update resulted in a decrease in our 2021 and 2022 total gross global Scope 1 emissions by 0.1 million metric tons of CO2e. For comparability, we have revi"
+        },
+        {
+          "firm": "CUMMINS INC",
+          "firm_id": "003650",
+          "sha256": "0382c5993345",
+          "pages": [
+            30,
+            30
+          ],
+          "kind": "table",
+          "score": 5.9902,
+          "relevant": true,
+          "text": "|ENVIRONMENTAL PERFORMANCE|2018|2019|2020|2021|2022||| |---|---|---|---|---|---|---|---| |**ENVIRONMENTAL PERFORMANCE**|**2018**|**2019**|**2020**|**2021**|**20"
+        },
+        {
+          "firm": "POTLATCHDELTIC CORP",
+          "firm_id": "008692",
+          "sha256": "570c97427b65",
+          "pages": [
+            54,
+            54
+          ],
+          "kind": "text",
+          "score": 5.8546,
+          "relevant": false,
+          "text": "Wood Residuals Storage Boilers (CH4, N2O) RCO & Other Natural Gas Boiler Natural Gas Kiln Scope 2 Indirect GHG Emissions - Electricity31 SCOPE 1 GHG EMISSIONS B"
+        },
+        {
+          "firm": "ANTERO RESOURCES CORP",
+          "firm_id": "018465",
+          "sha256": "45b680794994",
+          "pages": [
+            68,
+            68
+          ],
+          "kind": "table",
+          "score": 5.6879,
+          "relevant": false,
+          "text": "||ANTERO RESOURCES|| |---|---|---| |**Parameter**|**Value**|**Units**| |**Scope 1 GHG Emissions**|**243,385**|**Metric tons CO2e**| |**Scope 2 GHG Emissions**|*"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tab-05",
+      "type": "table",
+      "query": "Percent of Clearwater Paper's energy from renewable sources in 2022",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 28073.124166810885,
+      "expected": [
+        {
+          "firm_id": "181931",
+          "sha256": "99b86e19d6f0",
+          "pages": [
+            35
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "CLEARWATER PAPER CORP",
+          "firm_id": "181931",
+          "sha256": "99b86e19d6f0",
+          "pages": [
+            35,
+            35
+          ],
+          "kind": "table",
+          "score": 7.3793,
+          "relevant": true,
+          "text": "|RENEWABLE AND NONRENEWABLE ENERGY (TOTAL KWH — BILLIONS)|||| |---|---|---|---| |Energy from Renewable Sources|5.4|5.5|5.4| |_Percent change from 2021 baseline_"
+        },
+        {
+          "firm": "CLEARWATER PAPER CORP",
+          "firm_id": "181931",
+          "sha256": "99b86e19d6f0",
+          "pages": [
+            11,
+            12
+          ],
+          "kind": "text",
+          "score": 6.2711,
+          "relevant": false,
+          "text": "Jason Roggenbauer, Vice President, Environmental, Health & Safety Energy Efficiency and Emissions Reductions Clearwater Paper is committed to using renewable en"
+        },
+        {
+          "firm": "CLEARWATER PAPER CORP",
+          "firm_id": "181931",
+          "sha256": "99b86e19d6f0",
+          "pages": [
+            12,
+            13
+          ],
+          "kind": "text",
+          "score": 6.1223,
+          "relevant": false,
+          "text": "As part of our ongoing efforts to evaluate energy quality and identify reduction opportunities, we also completed third-party energy surveys at two of our facil"
+        },
+        {
+          "firm": "TERADATA CORP",
+          "firm_id": "178310",
+          "sha256": "2a62605eef3b",
+          "pages": [
+            78,
+            78
+          ],
+          "kind": "text",
+          "score": 3.1021,
+          "relevant": false,
+          "text": "Energy Procuring renewable energy is key to achieving our net zero goal Renewable energy accounted for 69.6% of our overall electricity consumption in 2023, a +"
+        },
+        {
+          "firm": "DOUGLAS EMMETT INC",
+          "firm_id": "175307",
+          "sha256": "73aa876e4a77",
+          "pages": [
+            13,
+            13
+          ],
+          "kind": "text",
+          "score": 3.0085,
+          "relevant": false,
+          "text": "Our electricity is provided by utility providers (LA Department of Water and Power, Southern California Edison, and Hawaii Electric Company) through the grid. A"
+        },
+        {
+          "firm": "EQUITY RESIDENTIAL",
+          "firm_id": "028733",
+          "sha256": "463b54e7d1cc",
+          "pages": [
+            33,
+            34
+          ],
+          "kind": "text",
+          "score": 2.8836,
+          "relevant": false,
+          "text": "2022 Energy and Emissions Performance Against Goals and Key Metrics Key Emission Metrics In MWh Electricity consumption (from the grid) 184,529 181,470 161,979 "
+        },
+        {
+          "firm": "KRAFT HEINZ CO",
+          "firm_id": "005568",
+          "sha256": "605a9bf56c5f",
+          "pages": [
+            49,
+            49
+          ],
+          "kind": "text",
+          "score": 2.5812,
+          "relevant": false,
+          "text": "Kraft Heinz is committed to operating responsibly and doing our part in the critical global efforts to reduce the harmful impacts of climate change. Procure maj"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            24,
+            24
+          ],
+          "kind": "text",
+          "score": 0.5972,
+          "relevant": false,
+          "text": "Largest corporate purchaser of renewable energy in the world for the fourth year in a row, according to BloombergNEF 500+ Goal Match 100% of the electricity con"
+        },
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            34,
+            35
+          ],
+          "kind": "text",
+          "score": 0.3341,
+          "relevant": false,
+          "text": "In addition to \"capital light\" energy projects, we continue to allocate our own capital into the energy transition where it best fits our capital allocation pri"
+        },
+        {
+          "firm": "THOR INDUSTRIES INC",
+          "firm_id": "010549",
+          "sha256": "a21ca548cfea",
+          "pages": [
+            29,
+            29
+          ],
+          "kind": "text",
+          "score": 0.2661,
+          "relevant": false,
+          "text": "hot water, and CO2 shielding gas (which all fall under Scope 1 emissions). These additional fuels together accounted for less than 4% of THOR's total market-bas"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tab-06",
+      "type": "table",
+      "query": "Southwest Gas Scope 1 GHG emissions reported under GRI 305-1",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0,
+        "ndcg@10": 0.0
+      },
+      "latency_ms": 69469.84979207627,
+      "expected": [
+        {
+          "firm_id": "009890",
+          "sha256": "94a31a44cbf0",
+          "pages": [
+            71
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "BAKER HUGHES CO",
+          "firm_id": "032106",
+          "sha256": "39d26d3db724",
+          "pages": [
+            130,
+            131
+          ],
+          "kind": "text",
+          "score": 5.4877,
+          "relevant": false,
+          "text": "Planet performance index, pp. 180-184 Emissions 305-1* Direct (scope 1) GHG emissions Emissions are reported in accordance with the Greenhouse Gas Protocol. Ref"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            21,
+            22
+          ],
+          "kind": "text",
+          "score": 5.4645,
+          "relevant": false,
+          "text": "3.1 Gross Global Scope 1 and 2 Emissions, Percentage Methane, Percentage Covered under Emissions- Limiting Regulations (SASB Midstream EM-MD-110a.1, SASB Explor"
+        },
+        {
+          "firm": "DUPONT DE NEMOURS INC",
+          "firm_id": "004060",
+          "sha256": "af8f5855b4f4",
+          "pages": [
+            117,
+            118
+          ],
+          "kind": "text",
+          "score": 4.8303,
+          "relevant": false,
+          "text": "[1] The scope of our Scope 3 emissions reduction target includes reducing Scope 3 categories 1 and 12 by 25% by 2030 from the 2020 base year. These two categori"
+        },
+        {
+          "firm": "ADVANSIX INC",
+          "firm_id": "028070",
+          "sha256": "90642f6bb578",
+          "pages": [
+            64,
+            65
+          ],
+          "kind": "text",
+          "score": 4.7658,
+          "relevant": false,
+          "text": "Summary of GHG Emissions in metric tons CO2e: Scope 1 2,450,592 2,354,162 2,134,476 2,308,767 2,171,485 2,180,433 Scope 2 203,473 183,606 167,382 172,347 179,64"
+        },
+        {
+          "firm": "BRISTOW GROUP INC",
+          "firm_id": "008092",
+          "sha256": "ff0eb49e3618",
+          "pages": [
+            43,
+            43
+          ],
+          "kind": "text",
+          "score": 4.7514,
+          "relevant": false,
+          "text": "GRI 305: Emissions 2016 3-3 Management of material topics z Greenhouse Gas Emissions z Fleet and Fuel Efficiency 305-1 Direct (Scope 1) GHG emissions z Greenhou"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            34,
+            34
+          ],
+          "kind": "text",
+          "score": 4.7097,
+          "relevant": false,
+          "text": "(GRI 305-3/GRI 11.1.7, CDP C6.5) Scope 3 emissions are other indirect GHG emissions from sources upstream and downstream of our value chain that are not owned o"
+        },
+        {
+          "firm": "ENERSYS",
+          "firm_id": "160893",
+          "sha256": "a87370ce3ff6",
+          "pages": [
+            22,
+            24
+          ],
+          "kind": "text",
+          "score": 4.6144,
+          "relevant": false,
+          "text": "We have disclosed Scope 3 emissions for 2022 and 2023. “ All of us want to leave behind a world for our children and grandchildren that is better than the one w"
+        },
+        {
+          "firm": "CARRIER GLOBAL CORP",
+          "firm_id": "036191",
+          "sha256": "f9f1d048e76e",
+          "pages": [
+            64,
+            64
+          ],
+          "kind": "table",
+          "score": 4.612,
+          "relevant": false,
+          "text": "|Greenhouse Gas Inventory|y|| |---|---|---| |**Greenhouse Gas Inventor**|** y**|** y**| |**GRI 305-1, 305-2:** **Scope 1 and Scope 2** **GHG emissions1**||**Uni"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            24,
+            25
+          ],
+          "kind": "text",
+          "score": 4.5493,
+          "relevant": false,
+          "text": "(SASB Midstream EM-MD-110a.2, SASB Exploration & Production EM-EP-110a.3, GRI 2-12, GRI 305-2/GRI 11.1.6, GRI 305-5/11.2.3, CDP C1.1b, CDP C3.1) 3.2.1 GHG Emiss"
+        },
+        {
+          "firm": "GENERAC HOLDINGS INC",
+          "firm_id": "183736",
+          "sha256": "1d9b118fdf84",
+          "pages": [
+            79,
+            79
+          ],
+          "kind": "table",
+          "score": 4.5225,
+          "relevant": false,
+          "text": "|GRI 305: Emissions 2016|| |---|---| |**Disclosure**|**Location**| |305-1 Direct (Scope 1) GHG emissions|Emissions Management - Greenhouse Gas Emissions| |305-2"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tab-07",
+      "type": "table",
+      "query": "Micron absolute Scope 1 reduction target and how calendar 2022 compared with the 2020 baseline",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 0.5,
+        "ndcg@10": 0.6309297535714575
+      },
+      "latency_ms": 22618.030957877636,
+      "expected": [
+        {
+          "firm_id": "007343",
+          "sha256": "5561674f87ba",
+          "pages": [
+            28
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "AUTOLIV INC",
+          "firm_id": "064690",
+          "sha256": "d862ae9447dc",
+          "pages": [
+            60,
+            60
+          ],
+          "kind": "text",
+          "score": 4.4528,
+          "relevant": false,
+          "text": "Reduce absolute Scope 3 upstream emissions by 15% from a 2018 base year The Scope 1+2 SBT is 1.5°C aligned and has a baseline of 423 kton. 2023 Scope 1+2 emissi"
+        },
+        {
+          "firm": "MICRON TECHNOLOGY INC",
+          "firm_id": "007343",
+          "sha256": "5561674f87ba",
+          "pages": [
+            28,
+            28
+          ],
+          "kind": "text",
+          "score": 4.2392,
+          "relevant": true,
+          "text": "Goals and aspirations Ambitious time-bound targets demonstrate our commitment to reducing greenhouse gas emissions, adopting renewable energy and improving wast"
+        },
+        {
+          "firm": "WELLTOWER INC",
+          "firm_id": "005543",
+          "sha256": "bdb759d387a2",
+          "pages": [
+            14,
+            15
+          ],
+          "kind": "text",
+          "score": 3.9271,
+          "relevant": false,
+          "text": "BASELINE › Managing Our Impact Our goal is to reduce GHG emissions through the direct operations of our outpatient medical facilities and operational influence "
+        },
+        {
+          "firm": "COGNIZANT TECH SOLUTIONS",
+          "firm_id": "111864",
+          "sha256": "37ecd0fcd4aa",
+          "pages": [
+            26,
+            26
+          ],
+          "kind": "text",
+          "score": 3.9166,
+          "relevant": false,
+          "text": "• Obtain 100% of our electricity from renewable sources by 2026 • Reduce absolute GHG emissions by 50% by 2030 • Reduce absolute GHG emissions by 90% by 2040 Ou"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            25,
+            25
+          ],
+          "kind": "text",
+          "score": 3.8383,
+          "relevant": false,
+          "text": "In 2020, we adopted a climate-related risk framework with an ambition to reduce our operational greenhouse gas (GHG) emissions to net-zero by 2050. To that end,"
+        },
+        {
+          "firm": "MGP INGREDIENTS INC",
+          "firm_id": "014891",
+          "sha256": "8942ed07c0c9",
+          "pages": [
+            12,
+            12
+          ],
+          "kind": "text",
+          "score": 3.6162,
+          "relevant": false,
+          "text": "Scope 1 (Baseline Year) Scope 1 Scope 2 (Baseline Year) Scope 2 2022 was MGP’s baseline year for GHG emissions for its U.S.- based operations and MGP continues "
+        },
+        {
+          "firm": "MICRON TECHNOLOGY INC",
+          "firm_id": "007343",
+          "sha256": "5561674f87ba",
+          "pages": [
+            28,
+            29
+          ],
+          "kind": "text",
+          "score": 3.5,
+          "relevant": true,
+          "text": "1 Micron’s environmental performance is measured by calendar year. Environmental goals are targeted for the end of the referenced calendar year. 2 This is a CY2"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            26,
+            27
+          ],
+          "kind": "text",
+          "score": 3.1739,
+          "relevant": false,
+          "text": "Medium-Term (2030) Reduce GHG intensity 50-60% (from 40-50%)³ Near-zero methane intensity target <1.5 kg CO2e/BOE Long-Term (2050) Net-zero emissions ambition¹ "
+        },
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            23,
+            24
+          ],
+          "kind": "text",
+          "score": 2.9493,
+          "relevant": false,
+          "text": "2021 PROGRESS: Green Plains commits to reducing absolute Scope 1 and Scope 2 GHG emissions 37.8% from a 2021 base year by 2030.* Green Plains also commits to re"
+        },
+        {
+          "firm": "TRANE TECHNOLOGIES PLC",
+          "firm_id": "005959",
+          "sha256": "d609b274d265",
+          "pages": [
+            23,
+            23
+          ],
+          "kind": "text",
+          "score": 2.9413,
+          "relevant": false,
+          "text": "Scope 1 & 2 GHG emissions Refrigerant losses, fuel consumption and electricity use contribute to our Scope 1 and 2 GHG emissions. While our Scope 1 and 2 emissi"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tab-08",
+      "type": "table",
+      "query": "MDU Resources owned coal nameplate capacity in 2023 versus the 2005 baseline",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 17765.701750060543,
+      "expected": [
+        {
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            58
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            58,
+            58
+          ],
+          "kind": "table",
+          "score": 5.8784,
+          "relevant": true,
+          "text": "|Ref. No.|Refer to the ‘EEI Definitions’ tab for more information on each metric|2005 Baseline|2021|2022|2023|Comments, Links, Additional Information, and Notes"
+        },
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            17,
+            19
+          ],
+          "kind": "text",
+          "score": 5.0566,
+          "relevant": false,
+          "text": "Our focus in 2024 is to implement the tracking and corrective procedures for sources that currently account for approximately 50% of WBI Energy’s total methane "
+        },
+        {
+          "firm": "EVERGY INC",
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            8,
+            9
+          ],
+          "kind": "text",
+          "score": 4.3378,
+          "relevant": false,
+          "text": "In 2023, almost half of the electricity we generated came from carbon-free sources. Since 2005, we have added nearly 4,500 megawatts of renewable generation (in"
+        },
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            60,
+            60
+          ],
+          "kind": "table",
+          "score": 4.1503,
+          "relevant": false,
+          "text": "|Ref. No.|Refer to the ‘EEI Definitions’ tab for more information on each metric|2005 Baseline|2021|2022|2023|Comments, Links, Additional Information, and Notes"
+        },
+        {
+          "firm": "WARRIOR MET COAL INC",
+          "firm_id": "030397",
+          "sha256": "45ef242c250c",
+          "pages": [
+            6,
+            7
+          ],
+          "kind": "text",
+          "score": 0.4176,
+          "relevant": false,
+          "text": "Current Capacity Mine 4 + Mine 7 Combined reserves and resources for three mines 40+ Years Incidence Rate than national rate for underground mines 52% Lower 60%"
+        },
+        {
+          "firm": "BLACK HILLS CORP",
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            16,
+            17
+          ],
+          "kind": "text",
+          "score": -1.2956,
+          "relevant": false,
+          "text": "A future that continues to use our natural resources that provides jobs and services to Wyoming residents.\" — Campbell Co., Wyoming, Office of Transformation Co"
+        },
+        {
+          "firm": "BLACK HILLS CORP",
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            12,
+            13
+          ],
+          "kind": "text",
+          "score": -2.2624,
+          "relevant": false,
+          "text": "BY THE NUMBERS › Electric utilities generation capacity › Natural gas emission reduction target2 • \u0007“Other” is fossil fuel generation from mixed resource power "
+        },
+        {
+          "firm": "WARRIOR MET COAL INC",
+          "firm_id": "030397",
+          "sha256": "45ef242c250c",
+          "pages": [
+            15,
+            17
+          ],
+          "kind": "text",
+          "score": -2.6691,
+          "relevant": false,
+          "text": "PROGRESS UPDATES › Full System Implementation › 2023 Water Quality Stewardship Award mineral reserves, specifically subpart 1300 of Regulation S-K under the Mod"
+        },
+        {
+          "firm": "INGREDION INC",
+          "firm_id": "066016",
+          "sha256": "bedca8158ac8",
+          "pages": [
+            80,
+            81
+          ],
+          "kind": "text",
+          "score": -7.5183,
+          "relevant": false,
+          "text": "Describe the organization’s process for identifying and assessing climate-related risks Describe the organization’s processes for managing climate-related risks"
+        },
+        {
+          "firm": "FASTENAL CO",
+          "firm_id": "014225",
+          "sha256": "7b9655cd66c8",
+          "pages": [
+            65,
+            65
+          ],
+          "kind": "table",
+          "score": -7.7202,
+          "relevant": false,
+          "text": "||Disclosure|Answer|Reference| |---|---|---|---| ||Governance|The chair of the board has responsibility for climate-related issues. All directives for the agend"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tab-09",
+      "type": "table",
+      "query": "Evergy total Scope 1 CO2e emissions",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 19030.686208046973,
+      "expected": [
+        {
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            21
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "EVERGY INC",
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            21,
+            21
+          ],
+          "kind": "text",
+          "score": 8.8623,
+          "relevant": true,
+          "text": "*\u0007Total scope 1 CO2e includes total emissions from generating facilities, vehicle fleet, comfort heat, SF6 (a gas used as an insulator in high voltage equipment"
+        },
+        {
+          "firm": "EVERGY INC",
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            21,
+            21
+          ],
+          "kind": "table",
+          "score": 8.2153,
+          "relevant": true,
+          "text": "|Scope 1 (metric tons)|| |---|---| |Generation Emissions CO2|**22,961,09**| |Generation Emissions CO2e|**23,340,38**| |Total Scope 1 CO2e*|**23,429,23**|"
+        },
+        {
+          "firm": "EVERGY INC",
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            21,
+            21
+          ],
+          "kind": "text",
+          "score": 6.1091,
+          "relevant": true,
+          "text": "The table below summarizes Evergy’s 2022 scope 1, scope 2, and scope 3 emissions. These individual scope emissions represent several emissions sources that incl"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            23,
+            23
+          ],
+          "kind": "text",
+          "score": 4.9958,
+          "relevant": false,
+          "text": "Year Ended December 31, Operational Control (In million metric tons of CO2e, except percentages and emission intensity) Scope 1 emissions Total gross global Sco"
+        },
+        {
+          "firm": "VALARIS LTD",
+          "firm_id": "002270",
+          "sha256": "b9503bf25a1b",
+          "pages": [
+            41,
+            42
+          ],
+          "kind": "text",
+          "score": 4.9839,
+          "relevant": false,
+          "text": "Total CO2e is the amount of CO2 equivalent (CO2e) emissions from Scope 1 and Scope 2 sources. Scope 3 emissions are excluded from this total (see Table 6). We u"
+        },
+        {
+          "firm": "SKYWORKS SOLUTIONS INC",
+          "firm_id": "001327",
+          "sha256": "3437dd7e6b5e",
+          "pages": [
+            13,
+            14
+          ],
+          "kind": "text",
+          "score": 4.6045,
+          "relevant": false,
+          "text": "Greenhouse Gas Emissions Management › Factory Scope 1 and Scope 2 CO2e Emissions** **Calculated using Greenhouse Gas Protocol Market Based reporting methodology"
+        },
+        {
+          "firm": "PAYCOM SOFTWARE INC",
+          "firm_id": "020116",
+          "sha256": "616a04518927",
+          "pages": [
+            48,
+            48
+          ],
+          "kind": "text",
+          "score": 4.5731,
+          "relevant": false,
+          "text": "297 metric tons co2e Scope 1 - owned and operated locations 0 metric tons co2e › Market-based Scope 2 - owned and operated locations 297 metric tons co2e Total "
+        },
+        {
+          "firm": "UGI CORP",
+          "firm_id": "010801",
+          "sha256": "02b4e16768a1",
+          "pages": [
+            16,
+            17
+          ],
+          "kind": "text",
+          "score": 4.5404,
+          "relevant": false,
+          "text": "1\u0007 Scope 1: Per US EPA, Scope 1 emissions are direct greenhouse (GHG) emissions that occur from sources that are controlled or owned by an organization (e.g., e"
+        },
+        {
+          "firm": "ALLSTATE CORP",
+          "firm_id": "028349",
+          "sha256": "afab1848a111",
+          "pages": [
+            40,
+            41
+          ],
+          "kind": "text",
+          "score": 4.3395,
+          "relevant": false,
+          "text": "Scope 2 (market-based) Emissions (mtCO₂e) Emissions 2022 Emissions (mt CO₂e): Scope 1: 38,610 (mtCO₂e) Scope 1 38,610 Scope 1 20,932 Scope 2 (market-based): 54,"
+        },
+        {
+          "firm": "BAKER HUGHES CO",
+          "firm_id": "032106",
+          "sha256": "39d26d3db724",
+          "pages": [
+            69,
+            70
+          ],
+          "kind": "text",
+          "score": 4.2489,
+          "relevant": false,
+          "text": "Table 4-2: Scope 1 emissions breakdown (CO2e) Category (Base year) Change from 2019 base year MT CO2e Percent Fleet 141,416 92,710 -48,706 -34.4% Field activiti"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "tab-10",
+      "type": "table",
+      "query": "Carbon price assumed in Pfizer's TCFD net-zero scenario and the risk rating for carbon pricing",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 50939.65083290823,
+      "expected": [
+        {
+          "firm_id": "008530",
+          "sha256": "bdede22e74a5",
+          "pages": [
+            36
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "PFIZER INC",
+          "firm_id": "008530",
+          "sha256": "bdede22e74a5",
+          "pages": [
+            36,
+            36
+          ],
+          "kind": "table",
+          "score": 4.7052,
+          "relevant": true,
+          "text": "|Risk or opportunity|TCFD Category|Description|Scenario & Risk / Opportunity Rating|Potential Financial Impact| |---|---|---|---|---| |Transition Risk - Carbon|"
+        },
+        {
+          "firm": "CBOE GLOBAL MARKETS INC",
+          "firm_id": "184500",
+          "sha256": "1f148a018be5",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": 3.7734,
+          "relevant": false,
+          "text": "corporate operations ■ Carbon pricing that may impact future travel costs Within each of these categories, the analysis identified and assessed the impact of po"
+        },
+        {
+          "firm": "PFIZER INC",
+          "firm_id": "008530",
+          "sha256": "bdede22e74a5",
+          "pages": [
+            37,
+            37
+          ],
+          "kind": "table",
+          "score": 3.5452,
+          "relevant": false,
+          "text": "|Risk or opportunity|TCFD Category|Description|Scenario & Risk / Opportunity Rating|Potential Financial Impact| |---|---|---|---|---| |Transition Opportunity – "
+        },
+        {
+          "firm": "APA CORP",
+          "firm_id": "001678",
+          "sha256": "455b5c1959fe",
+          "pages": [
+            124,
+            124
+          ],
+          "kind": "text",
+          "score": 2.4874,
+          "relevant": false,
+          "text": "In the APS scenario, the decrease in oil demand corresponds to a decrease in oil price. The APS scenario reflects all countries’ announced climate commitments b"
+        },
+        {
+          "firm": "APA CORP",
+          "firm_id": "001678",
+          "sha256": "455b5c1959fe",
+          "pages": [
+            123,
+            124
+          ],
+          "kind": "text",
+          "score": 2.2391,
+          "relevant": false,
+          "text": "As a result, in our climate-related risk assessments, we include external predictions of demand, carbon pricing and comparison-pricing scenarios compared to our"
+        },
+        {
+          "firm": "APA CORP",
+          "firm_id": "001678",
+          "sha256": "455b5c1959fe",
+          "pages": [
+            124,
+            125
+          ],
+          "kind": "text",
+          "score": 2.153,
+          "relevant": false,
+          "text": "Strategy per day, through 2030, then more rapidly declining to less than 57 million Bbls per day in 2050. The APS scenario predicts a more subdued price decline"
+        },
+        {
+          "firm": "CBOE GLOBAL MARKETS INC",
+          "firm_id": "184500",
+          "sha256": "1f148a018be5",
+          "pages": [
+            61,
+            61
+          ],
+          "kind": "text",
+          "score": 2.1045,
+          "relevant": false,
+          "text": "Cboe conducted a preliminary scenario analysis using three scenarios: RCP 2.6, RCP 6.0 and RCP 8.5. RCP 2.6 represents a 2°C or lower scenario. In 2022, we enga"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            20,
+            21
+          ],
+          "kind": "text",
+          "score": 1.7131,
+          "relevant": false,
+          "text": "• Captured carbon plays a critical role in emissions reduction, expanding to 6 gigatonnes per annum by 2050. • Hydrogen market grows to around 430 million tonne"
+        },
+        {
+          "firm": "OWENS CORNING",
+          "firm_id": "008214",
+          "sha256": "fa086a2e8dc5",
+          "pages": [
+            369,
+            369
+          ],
+          "kind": "text",
+          "score": 1.0979,
+          "relevant": false,
+          "text": "TCFD | CLIMATE RISK & OPPORTUNITIES › Understanding the Cost of Emissions Owens Corning has established an internal price for carbon emissions — a best practice"
+        },
+        {
+          "firm": "PFIZER INC",
+          "firm_id": "008530",
+          "sha256": "bdede22e74a5",
+          "pages": [
+            38,
+            39
+          ],
+          "kind": "text",
+          "score": 1.016,
+          "relevant": false,
+          "text": "Site protection systems improvements and maintenance costs are estimated at $0.1 million annually. Direct staff costs related to managing this risk is estimated"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "co-02",
+      "type": "company",
+      "query": "Which coal plant conversions and retirements are in the electric utility's emission reduction pathway?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 68127.0553751383,
+      "expected": [
+        {
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "BLACK HILLS CORP",
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            12,
+            13
+          ],
+          "kind": "text",
+          "score": 4.8926,
+          "relevant": true,
+          "text": "BY THE NUMBERS › Electric utilities generation capacity › Natural gas emission reduction target2 • \u0007“Other” is fossil fuel generation from mixed resource power "
+        },
+        {
+          "firm": "BLACK HILLS CORP",
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            48,
+            48
+          ],
+          "kind": "table",
+          "score": 3.4706,
+          "relevant": false,
+          "text": "|Topic|SASB Code|Accounting Metric|Response| |---|---|---|---| |**Greenhouse Gas Emissions &** **Energy Resource Planning**|IF-EU-110a.1|(1) Gross global Scope "
+        },
+        {
+          "firm": "BLACK HILLS CORP",
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            13,
+            15
+          ],
+          "kind": "text",
+          "score": 3.3212,
+          "relevant": true,
+          "text": "100 MW 50 MW 31 MW 51 MW 40% 100 MW 44 MW 4 MW 70% 80.5 MW Wyodak Plant Retirement 1. Added renewable capacities as filed in resource plans, existing resource’s"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "co-03",
+      "type": "company",
+      "query": "How far had CO2 emissions fallen from 2005 levels by 2023, and what are the interim and long-term targets?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 52111.88529198989,
+      "expected": [
+        {
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "EVERGY INC",
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            8,
+            8
+          ],
+          "kind": "text",
+          "score": 4.496,
+          "relevant": true,
+          "text": "Our most recent Integrated Resource Plan (IRP) outlines our intention to add 5,100 megawatts of renewable energy from wind and solar and 6,000 MW of firm, dispa"
+        },
+        {
+          "firm": "EVERGY INC",
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            19,
+            20
+          ],
+          "kind": "text",
+          "score": 1.9323,
+          "relevant": false,
+          "text": "Department of Transportation Federal Motor Carrier Safety Administration and received a satisfactory rating. This confirms we are meeting Federal requirements f"
+        },
+        {
+          "firm": "EVERGY INC",
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": 1.6478,
+          "relevant": false,
+          "text": "These external factors are outside of Evergy’s control, and without these enabling factors, we cannot be certain about the achievement of Evergy’s long-term emi"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "co-04",
+      "type": "company",
+      "query": "What share of mill energy comes from biomass rather than fossil fuels?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 15865.693915868178,
+      "expected": [
+        {
+          "firm_id": "039651",
+          "sha256": "80f2adaff02b",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "SYLVAMO CORP",
+          "firm_id": "039651",
+          "sha256": "80f2adaff02b",
+          "pages": [
+            4,
+            4
+          ],
+          "kind": "text",
+          "score": 4.1101,
+          "relevant": true,
+          "text": "years of the Chamex Institute of mill energy generated from renewable, carbon-neutral biomass residuals rather than fossil fuels 26% 85% of leadership roles hel"
+        },
+        {
+          "firm": "SYLVAMO CORP",
+          "firm_id": "039651",
+          "sha256": "80f2adaff02b",
+          "pages": [
+            8,
+            9
+          ],
+          "kind": "text",
+          "score": 2.6052,
+          "relevant": false,
+          "text": "We generate more than 80% of our total mill energy needs from renewable, carbon-neutral biomass residuals instead of using fossil fuels. Emissions (Scope 1, 2 a"
+        },
+        {
+          "firm": "SYLVAMO CORP",
+          "firm_id": "039651",
+          "sha256": "80f2adaff02b",
+          "pages": [
+            7,
+            8
+          ],
+          "kind": "text",
+          "score": -4.058,
+          "relevant": false,
+          "text": "forestland, located close to our mills, that provide a sustainable source of high-quality hardwood fiber. Eucalyptus trees produce an ideal fiber for papermakin"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "co-07",
+      "type": "company",
+      "query": "What is the customer emissions avoidance goal and progress so far?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 0.3333333333333333,
+        "ndcg@10": 0.5
+      },
+      "latency_ms": 23000.461834017187,
+      "expected": [
+        {
+          "firm_id": "036191",
+          "sha256": "f9f1d048e76e",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "CARRIER GLOBAL CORP",
+          "firm_id": "036191",
+          "sha256": "f9f1d048e76e",
+          "pages": [
+            10,
+            11
+          ],
+          "kind": "text",
+          "score": -0.5888,
+          "relevant": false,
+          "text": "• \u0007Convert fleet to alternative-fuel vehicles • \u0007Secure on-site and purchased renewable energy DOWNSTREAM SCOPE 3 • Use of sold products Innovate and disrupt • "
+        },
+        {
+          "firm": "CARRIER GLOBAL CORP",
+          "firm_id": "036191",
+          "sha256": "f9f1d048e76e",
+          "pages": [
+            11,
+            11
+          ],
+          "kind": "text",
+          "score": -1.005,
+          "relevant": false,
+          "text": "Advancing Toward 1 Gigaton › How We Are Progressing Toward Our Gigaton Goal • \u0007Expanding our aftermarket and digital solutions that use artificial intelligence "
+        },
+        {
+          "firm": "CARRIER GLOBAL CORP",
+          "firm_id": "036191",
+          "sha256": "f9f1d048e76e",
+          "pages": [
+            4,
+            4
+          ],
+          "kind": "text",
+          "score": -2.1097,
+          "relevant": true,
+          "text": "And, roughly 70% of European Union customers are actively reducing energy consumption at home. Sustainability is at Carrier’s core, and we continue to drive dec"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "co-08",
+      "type": "company",
+      "query": "What on-site renewable energy has the railcar manufacturer installed?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 54878.87695804238,
+      "expected": [
+        {
+          "firm_id": "030463",
+          "sha256": "d932d5dd4dbe",
+          "pages": [
+            4,
+            6,
+            8
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "GREENBRIER COS INC (THE)",
+          "firm_id": "030463",
+          "sha256": "d932d5dd4dbe",
+          "pages": [
+            4,
+            4
+          ],
+          "kind": "table",
+          "score": 0.7136,
+          "relevant": true,
+          "text": "|1 925 49% 8 46,000 $1M+ U.S. tons new railcar manufacturing solar panels installed at recycled steel purchased Employee Resource Groups material reused, reclai"
+        },
+        {
+          "firm": "GREENBRIER COS INC (THE)",
+          "firm_id": "030463",
+          "sha256": "d932d5dd4dbe",
+          "pages": [
+            3,
+            3
+          ],
+          "kind": "text",
+          "score": -5.2692,
+          "relevant": false,
+          "text": "Designs, builds and markets freight railcars in North America, Europe and Brazil Provides freight railcar wheels, parts, maintenance, management and retrofittin"
+        },
+        {
+          "firm": "GREENBRIER COS INC (THE)",
+          "firm_id": "030463",
+          "sha256": "d932d5dd4dbe",
+          "pages": [
+            25,
+            26
+          ],
+          "kind": "text",
+          "score": -5.3749,
+          "relevant": false,
+          "text": "Product Innovation, Performance & Life Cycle › Sustainable Conversions › Stretch Conversions 2 “Walking-Working Surfaces and Personal Protective Equipment,” OSH"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "co-10",
+      "type": "company",
+      "query": "Where will the lithium-ion battery gigafactory be built and how much will it cost?",
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "latency_ms": 24507.756041828543,
+      "expected": [
+        {
+          "firm_id": "160893",
+          "sha256": "a87370ce3ff6",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "ENERSYS",
+          "firm_id": "160893",
+          "sha256": "a87370ce3ff6",
+          "pages": [
+            13,
+            13
+          ],
+          "kind": "text",
+          "score": 3.6096,
+          "relevant": true,
+          "text": "EnerSys recently secured a comprehensive incentive package through South Carolina and Greenville County valued at approximately $200 million, which includes a c"
+        },
+        {
+          "firm": "ENERSYS",
+          "firm_id": "160893",
+          "sha256": "a87370ce3ff6",
+          "pages": [
+            13,
+            13
+          ],
+          "kind": "text",
+          "score": -0.6077,
+          "relevant": true,
+          "text": "By coupling fast charging with robust battery storage, EnerSys offers a complete energy system to power an evolving world. NEW VENTURES SOLUTIONS FOR ENERGY MAN"
+        },
+        {
+          "firm": "ENERSYS",
+          "firm_id": "160893",
+          "sha256": "a87370ce3ff6",
+          "pages": [
+            12,
+            12
+          ],
+          "kind": "text",
+          "score": -5.161,
+          "relevant": false,
+          "text": "The Specialty line of business includes specialty batteries for aerospace and defense applications, premium automotive, security systems, large over-the-road tr"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "multi-01",
+      "type": "multi",
+      "query": "Which electric utilities have announced dates or plans for retiring or exiting coal-fired generation?",
+      "metrics": {
+        "recall@5": 0.2,
+        "recall@10": 0.8,
+        "mrr@10": 0.5,
+        "ndcg@10": 0.5499483643148054
+      },
+      "latency_ms": 21618.008541176096,
+      "expected": [
+        {
+          "firm_id": "008455",
+          "sha256": "c275c75c2929",
+          "pages": [
+            3,
+            12,
+            13,
+            16
+          ]
+        },
+        {
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            13
+          ]
+        },
+        {
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            8
+          ]
+        },
+        {
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            18,
+            58
+          ]
+        },
+        {
+          "firm_id": "010860",
+          "sha256": "36d4ac020c0f",
+          "pages": [
+            4,
+            20
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "NRG ENERGY INC",
+          "firm_id": "135990",
+          "sha256": "fc8c65ef21f3",
+          "pages": [
+            20,
+            21
+          ],
+          "kind": "text",
+          "score": 2.4755,
+          "relevant": false,
+          "text": "Divestment of select high-emissions assets Deployment of new technologies and innovations Asset retirements and divestitures Since 2014, we have retired or dive"
+        },
+        {
+          "firm": "BLACK HILLS CORP",
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            13,
+            15
+          ],
+          "kind": "text",
+          "score": 0.8095,
+          "relevant": true,
+          "text": "100 MW 50 MW 31 MW 51 MW 40% 100 MW 44 MW 4 MW 70% 80.5 MW Wyodak Plant Retirement 1. Added renewable capacities as filed in resource plans, existing resource’s"
+        },
+        {
+          "firm": "BLACK HILLS CORP",
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            48,
+            48
+          ],
+          "kind": "table",
+          "score": 0.5083,
+          "relevant": false,
+          "text": "|Topic|SASB Code|Accounting Metric|Response| |---|---|---|---| |**Greenhouse Gas Emissions &** **Energy Resource Planning**|IF-EU-110a.1|(1) Gross global Scope "
+        },
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": 0.436,
+          "relevant": false,
+          "text": "We no longer operate any wholly owned coal-fired electric generation facilities with closures in 2021 and 2022. Hazardous Waste Montana-Dakota Utilities’ electr"
+        },
+        {
+          "firm": "BLACK HILLS CORP",
+          "firm_id": "002259",
+          "sha256": "5fa688b2c8b3",
+          "pages": [
+            12,
+            13
+          ],
+          "kind": "text",
+          "score": 0.1445,
+          "relevant": true,
+          "text": "BY THE NUMBERS › Electric utilities generation capacity › Natural gas emission reduction target2 • \u0007“Other” is fossil fuel generation from mixed resource power "
+        },
+        {
+          "firm": "MDU RESOURCES GROUP INC",
+          "firm_id": "006867",
+          "sha256": "14dd5d035d01",
+          "pages": [
+            17,
+            19
+          ],
+          "kind": "text",
+          "score": -0.5291,
+          "relevant": true,
+          "text": "Our focus in 2024 is to implement the tracking and corrective procedures for sources that currently account for approximately 50% of WBI Energy’s total methane "
+        },
+        {
+          "firm": "PPL CORP",
+          "firm_id": "008455",
+          "sha256": "c275c75c2929",
+          "pages": [
+            16,
+            16
+          ],
+          "kind": "text",
+          "score": -1.2451,
+          "relevant": true,
+          "text": "Projected Coal-Fired Generation Capacity > Economically retire coal-fired generation. > Advance cleaner power generation and leverage future technologies. > Mai"
+        },
+        {
+          "firm": "PPL CORP",
+          "firm_id": "008455",
+          "sha256": "c275c75c2929",
+          "pages": [
+            12,
+            12
+          ],
+          "kind": "text",
+          "score": -1.535,
+          "relevant": true,
+          "text": "LG&E and KU received regulatory approval to retire 600 megawatts of aging coal generation and more than 50 megawatts of aging peaking units by 2027 and replace "
+        },
+        {
+          "firm": "EVERGY INC",
+          "firm_id": "006338",
+          "sha256": "c7a2b26ce8c2",
+          "pages": [
+            8,
+            9
+          ],
+          "kind": "text",
+          "score": -2.1763,
+          "relevant": true,
+          "text": "In 2023, almost half of the electricity we generated came from carbon-free sources. Since 2005, we have added nearly 4,500 megawatts of renewable generation (in"
+        },
+        {
+          "firm": "PPL CORP",
+          "firm_id": "008455",
+          "sha256": "c275c75c2929",
+          "pages": [
+            36,
+            36
+          ],
+          "kind": "text",
+          "score": -2.338,
+          "relevant": false,
+          "text": "We carefully consider environmental and economic factors that impact employees, communities and customers when assessing and planning development activity. The "
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "multi-02",
+      "type": "multi",
+      "query": "Which companies are members of the RE100 renewable electricity initiative?",
+      "metrics": {
+        "recall@5": 0.16666666666666666,
+        "recall@10": 0.5,
+        "mrr@10": 1.0,
+        "ndcg@10": 0.49893031775455193
+      },
+      "latency_ms": 20589.57725018263,
+      "expected": [
+        {
+          "firm_id": "179534",
+          "sha256": "72fb0d21305c",
+          "pages": [
+            13,
+            52
+          ]
+        },
+        {
+          "firm_id": "001878",
+          "sha256": "3d4f347d215d",
+          "pages": [
+            14,
+            87
+          ]
+        },
+        {
+          "firm_id": "005606",
+          "sha256": "f6b79c9bfc36",
+          "pages": [
+            13,
+            20
+          ]
+        },
+        {
+          "firm_id": "030990",
+          "sha256": "5dcdcc398ee4",
+          "pages": [
+            14
+          ]
+        },
+        {
+          "firm_id": "008530",
+          "sha256": "bdede22e74a5",
+          "pages": [
+            38
+          ]
+        },
+        {
+          "firm_id": "012151",
+          "sha256": "aa3514d25f1f",
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "COTY INC",
+          "firm_id": "012151",
+          "sha256": "aa3514d25f1f",
+          "pages": [
+            9,
+            10
+          ],
+          "kind": "text",
+          "score": 6.4104,
+          "relevant": true,
+          "text": "Our energy strategy is centered around reduction and efficiency, transitioning to renewable electricity sources, and implementing on-site energy generation wher"
+        },
+        {
+          "firm": "TRANE TECHNOLOGIES PLC",
+          "firm_id": "005959",
+          "sha256": "d609b274d265",
+          "pages": [
+            71,
+            71
+          ],
+          "kind": "text",
+          "score": 4.1384,
+          "relevant": false,
+          "text": "Trane Technologies collaborates with like-minded organizations to accelerate progress toward a sustainable future. Our public commitments and involvement in coa"
+        },
+        {
+          "firm": "DUPONT DE NEMOURS INC",
+          "firm_id": "004060",
+          "sha256": "af8f5855b4f4",
+          "pages": [
+            138,
+            138
+          ],
+          "kind": "text",
+          "score": 3.0453,
+          "relevant": false,
+          "text": "We’re pleased to report that through focus on actions aligned with our climate strategy we have surpassed both in 2023. In addition, we’ve surpassed our near-te"
+        },
+        {
+          "firm": "LEAR CORP",
+          "firm_id": "016477",
+          "sha256": "8aa6742683ef",
+          "pages": [
+            22,
+            23
+          ],
+          "kind": "text",
+          "score": 2.3875,
+          "relevant": false,
+          "text": "• Supplier Partnership for the Environment – Lear collaborated with automakers and suppliers on developing a framework to help companies in the automotive value"
+        },
+        {
+          "firm": "TRANE TECHNOLOGIES PLC",
+          "firm_id": "005959",
+          "sha256": "d609b274d265",
+          "pages": [
+            27,
+            28
+          ],
+          "kind": "text",
+          "score": 1.4454,
+          "relevant": false,
+          "text": "EMBEDDING SUSTAINABILITY New ideas & initiatives Our Information Technology (IT) function created an IT Sustainability Team with the purpose of evaluating and i"
+        },
+        {
+          "firm": "EBAY INC",
+          "firm_id": "114524",
+          "sha256": "1ee8051d84ec",
+          "pages": [
+            20,
+            21
+          ],
+          "kind": "text",
+          "score": 0.7769,
+          "relevant": false,
+          "text": "center cooling strategies. Furthermore, artificial intelligence (AI) demand is on the rise and driving a number of key company initiatives. Our data center team"
+        },
+        {
+          "firm": "VISA INC",
+          "firm_id": "179534",
+          "sha256": "72fb0d21305c",
+          "pages": [
+            51,
+            52
+          ],
+          "kind": "text",
+          "score": 0.4043,
+          "relevant": true,
+          "text": "Ecosystems & Biodiversity management projects in our carbon offset strategy. Visa also considers our impact to local ecosystems and biodiversity through our com"
+        },
+        {
+          "firm": "CAPITAL ONE FINANCIAL CORP",
+          "firm_id": "030990",
+          "sha256": "5dcdcc398ee4",
+          "pages": [
+            14,
+            15
+          ],
+          "kind": "text",
+          "score": -1.1256,
+          "relevant": true,
+          "text": "Set goal for 100% renewable electricity and third GHG reduction goal of becoming carbon neutral for Scope 1 and 2 emissions and business travel emissions in Sco"
+        },
+        {
+          "firm": "DUPONT DE NEMOURS INC",
+          "firm_id": "004060",
+          "sha256": "af8f5855b4f4",
+          "pages": [
+            41,
+            41
+          ],
+          "kind": "text",
+          "score": -1.2388,
+          "relevant": false,
+          "text": "Read on in this section for details of how we achieved these accomplishments. 58% reduction of Scopes 1 and 2 emissions from the 2019 baseline vs. 50% goal 39% "
+        },
+        {
+          "firm": "CIGNA GROUP (THE)",
+          "firm_id": "002547",
+          "sha256": "78f8e1e0f275",
+          "pages": [
+            51,
+            51
+          ],
+          "kind": "text",
+          "score": -1.3882,
+          "relevant": false,
+          "text": "Climate Change and Emissions › Our GHG Footprint › How We Will Achieve Carbon-Neutral Operations We are committed to maintaining carbon-neutral operations after"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "multi-03",
+      "type": "multi",
+      "query": "Companies recognized by the EPA as ENERGY STAR Partner of the Year",
+      "metrics": {
+        "recall@5": 0.3333333333333333,
+        "recall@10": 0.3333333333333333,
+        "mrr@10": 0.5,
+        "ndcg@10": 0.2960819109658652
+      },
+      "latency_ms": 19139.040333917364,
+      "expected": [
+        {
+          "firm_id": "065290",
+          "sha256": "28d166963879",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "firm_id": "005543",
+          "sha256": "bdb759d387a2",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "firm_id": "183736",
+          "sha256": "1d9b118fdf84",
+          "pages": [
+            17,
+            73
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "DOUGLAS EMMETT INC",
+          "firm_id": "175307",
+          "sha256": "73aa876e4a77",
+          "pages": [
+            9,
+            9
+          ],
+          "kind": "text",
+          "score": 7.9859,
+          "relevant": false,
+          "text": "As an ENERGY STAR Partner of the United States Environmental Protection Agency for many years, we were one of the first companies to be recognized by the EPA as"
+        },
+        {
+          "firm": "GENERAC HOLDINGS INC",
+          "firm_id": "183736",
+          "sha256": "1d9b118fdf84",
+          "pages": [
+            17,
+            17
+          ],
+          "kind": "text",
+          "score": 7.0171,
+          "relevant": true,
+          "text": "New York Post Two of Generac’s Home Standby Generators made the New York Post’s list of 8 best home generators to keep your power running. ENERGY STAR® – 2023 P"
+        },
+        {
+          "firm": "WELLTOWER INC",
+          "firm_id": "005543",
+          "sha256": "bdb759d387a2",
+          "pages": [
+            16,
+            17
+          ],
+          "kind": "text",
+          "score": 4.982,
+          "relevant": false,
+          "text": "Welltower advances energy efficiency measures throughout our operations using a range of strategies and portfolio-level oversight. Energy Intensity (kBtu/sqft) "
+        },
+        {
+          "firm": "NORTHROP GRUMMAN CORP",
+          "firm_id": "007985",
+          "sha256": "75f71315ab9c",
+          "pages": [
+            57,
+            57
+          ],
+          "kind": "text",
+          "score": 4.9693,
+          "relevant": false,
+          "text": "Our energy conservation strategy leverages both external partnerships and internal initiatives to drive efficiencies. Externally, we collaborate with the EPA as"
+        },
+        {
+          "firm": "THERMO FISHER SCIENTIFIC INC",
+          "firm_id": "010530",
+          "sha256": "2fdb709aba7b",
+          "pages": [
+            67,
+            70
+          ],
+          "kind": "text",
+          "score": 4.307,
+          "relevant": false,
+          "text": "37. \u0007Each greener product category consists of multiple products within a product line—all of which share the same environmentally beneficial feature(s). To hel"
+        },
+        {
+          "firm": "D R HORTON INC",
+          "firm_id": "025340",
+          "sha256": "2174e9a95838",
+          "pages": [
+            53,
+            54
+          ],
+          "kind": "text",
+          "score": 3.4047,
+          "relevant": false,
+          "text": "The EPA’s ENERGY STAR Certification is more rigorous and much more costly to obtain than a standard HERS rating, and the requirements have become more stringent"
+        },
+        {
+          "firm": "HNI CORP",
+          "firm_id": "005690",
+          "sha256": "373bf7111bab",
+          "pages": [
+            4,
+            6
+          ],
+          "kind": "text",
+          "score": 3.1649,
+          "relevant": false,
+          "text": "HNI named #6 of 500 of America’s Most Responsible Companies HNI named #6 of 500 of America’s Most Responsible Companies HNI recognized every year since 2018 by "
+        },
+        {
+          "firm": "CROWN HOLDINGS INC",
+          "firm_id": "003619",
+          "sha256": "459391574033",
+          "pages": [
+            48,
+            48
+          ],
+          "kind": "text",
+          "score": 3.0164,
+          "relevant": false,
+          "text": "This ranking emphasizes our Company values, goals and relationships with stakeholders, customers and colleagues across industries. Forbes For the third year in "
+        },
+        {
+          "firm": "FASTENAL CO",
+          "firm_id": "014225",
+          "sha256": "7b9655cd66c8",
+          "pages": [
+            35,
+            35
+          ],
+          "kind": "text",
+          "score": 2.5556,
+          "relevant": false,
+          "text": "We originally partnered with ENERGY STAR in early 2021 to benchmark our electricity and natural gas usage versus comparable buildings across Canada and the Unit"
+        },
+        {
+          "firm": "WELLTOWER INC",
+          "firm_id": "005543",
+          "sha256": "bdb759d387a2",
+          "pages": [
+            17,
+            17
+          ],
+          "kind": "text",
+          "score": 1.6854,
+          "relevant": false,
+          "text": "This recognition showcases our participation in and commitment to the ENERGY STAR program. Welltower relies on ENERGY STAR’s tools, resources, and benchmarking "
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "multi-04",
+      "type": "multi",
+      "query": "Which oil and gas producers participate in the UN Oil & Gas Methane Partnership 2.0?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.5,
+        "mrr@10": 0.16666666666666666,
+        "ndcg@10": 0.21840743681816419
+      },
+      "latency_ms": 16996.543416986242,
+      "expected": [
+        {
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            4,
+            17,
+            24
+          ]
+        },
+        {
+          "firm_id": "001678",
+          "sha256": "455b5c1959fe",
+          "pages": [
+            8,
+            14
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            31,
+            31
+          ],
+          "kind": "text",
+          "score": 4.1631,
+          "relevant": false,
+          "text": "related MACC projects. kg CO2e/BOE PATH TO NEAR-ZERO BY 2030 1. Pneumatics elimination 2. Flare downtime minimization 3. Thief hatch management 4. Continued MAC"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            31,
+            32
+          ],
+          "kind": "text",
+          "score": 2.683,
+          "relevant": false,
+          "text": "As part of OGMP 2.0, we committed to reporting methane emissions for all material sources from both operated and non-operated assets, according to our reporting"
+        },
+        {
+          "firm": "CONOCOPHILLIPS",
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            32,
+            33
+          ],
+          "kind": "text",
+          "score": 2.3406,
+          "relevant": false,
+          "text": "The Oil and Gas Methane Partnership 2.0 › Results and impacts to reported data Measurement-informed estimates: Using direct, measured data from a sample set of "
+        },
+        {
+          "firm": "APA CORP",
+          "firm_id": "001678",
+          "sha256": "455b5c1959fe",
+          "pages": [
+            39,
+            39
+          ],
+          "kind": "text",
+          "score": 1.2954,
+          "relevant": false,
+          "text": "We continue our long-standing participation in industry partnerships focused on reducing methane emissions by setting and meeting goals, cooperating in knowledg"
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            20,
+            20
+          ],
+          "kind": "text",
+          "score": 0.313,
+          "relevant": false,
+          "text": "Chevron is working with 64% decrease in upstream methane intensity since 2016 64% decrease in upstream methane intensity since 2016 64% decrease in upstream met"
+        },
+        {
+          "firm": "APA CORP",
+          "firm_id": "001678",
+          "sha256": "455b5c1959fe",
+          "pages": [
+            6,
+            9
+          ],
+          "kind": "text",
+          "score": -1.9777,
+          "relevant": true,
+          "text": "Stewardship We have an unwavering commitment to responsible operations. Ingenuity We set aggressive goals, question the status quo and seek top performance thro"
+        },
+        {
+          "firm": "APA CORP",
+          "firm_id": "001678",
+          "sha256": "455b5c1959fe",
+          "pages": [
+            128,
+            128
+          ],
+          "kind": "text",
+          "score": -2.9478,
+          "relevant": false,
+          "text": "40–47).  Collaborating with industry, governmental and nongovernmental partners to encourage others in our industry to reduce emissions and to develop more eff"
+        },
+        {
+          "firm": "MURPHY OIL CORP",
+          "firm_id": "007620",
+          "sha256": "530facbd386b",
+          "pages": [
+            26,
+            26
+          ],
+          "kind": "text",
+          "score": -3.2695,
+          "relevant": false,
+          "text": "These types of improvement projects contributed to our Eagle Ford Shale, Texas, operations flaring the lowest amount of natural gas per MCF of natural gas produ"
+        },
+        {
+          "firm": "KINDER MORGAN INC",
+          "firm_id": "006310",
+          "sha256": "44cf88d92482",
+          "pages": [
+            25,
+            26
+          ],
+          "kind": "text",
+          "score": -3.6064,
+          "relevant": false,
+          "text": "ONE Future members aspire to: limit energy waste; and achieve a cumulative methane emission intensity target, or “leakage” rate, for member companies of 1% or l"
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            50,
+            50
+          ],
+          "kind": "table",
+          "score": -3.7328,
+          "relevant": false,
+          "text": "|select climate-related engagement with trade associations|| |---|---| |We rarely agree 100% with any trade association, but we believe our participation is imp"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "multi-05",
+      "type": "multi",
+      "query": "Which companies are building, investing in or developing direct air capture technology?",
+      "metrics": {
+        "recall@5": 0.3333333333333333,
+        "recall@10": 0.3333333333333333,
+        "mrr@10": 1.0,
+        "ndcg@10": 0.46927872602275644
+      },
+      "latency_ms": 13641.9408749789,
+      "expected": [
+        {
+          "firm_id": "008549",
+          "sha256": "ca8e46526e96",
+          "pages": [
+            17
+          ]
+        },
+        {
+          "firm_id": "032106",
+          "sha256": "39d26d3db724",
+          "pages": [
+            29
+          ]
+        },
+        {
+          "firm_id": "008455",
+          "sha256": "c275c75c2929",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "BAKER HUGHES CO",
+          "firm_id": "032106",
+          "sha256": "39d26d3db724",
+          "pages": [
+            28,
+            29
+          ],
+          "kind": "text",
+          "score": 3.2696,
+          "relevant": true,
+          "text": "bolster oil and gas customers’ rig visualization and drive enhanced decision making across the well lifecycle. 7 Any use of the term “partner” is not meant to r"
+        },
+        {
+          "firm": "BAKER HUGHES CO",
+          "firm_id": "032106",
+          "sha256": "39d26d3db724",
+          "pages": [
+            94,
+            94
+          ],
+          "kind": "text",
+          "score": 3.1185,
+          "relevant": false,
+          "text": "social and governance in the European Union, we strive to be ahead of the curve in terms of compliance. Our approach to public policy has helped us recognize th"
+        },
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            27,
+            28
+          ],
+          "kind": "text",
+          "score": 1.9831,
+          "relevant": false,
+          "text": "Our Climate Strategy › Carbon Offsets and Removals Carbon offsets and removal technologies represent a valuable tool for reducing the amount of emissions in the"
+        },
+        {
+          "firm": "AMAZON.COM INC",
+          "firm_id": "064768",
+          "sha256": "f48d2859b1f6",
+          "pages": [
+            22,
+            22
+          ],
+          "kind": "text",
+          "score": -0.2498,
+          "relevant": false,
+          "text": "We also created the Agroforestry and Restoration Accelerator, which aims to restore degraded lands in ways that both remove carbon from the atmosphere and impro"
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            23,
+            23
+          ],
+          "kind": "text",
+          "score": -0.5726,
+          "relevant": false,
+          "text": "With this acquisition, we can market the RNG we either produce or procure through a nationwide network of CNG locations. carbon capture, utilization and storage"
+        },
+        {
+          "firm": "CHEVRON CORP",
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            52,
+            53
+          ],
+          "kind": "text",
+          "score": -1.2929,
+          "relevant": false,
+          "text": "Through innovative technology, we aim to drive continuous change for the supply of affordable, reliable, ever-cleaner energy. 140+ novel technology companies in"
+        },
+        {
+          "firm": "CARRIER GLOBAL CORP",
+          "firm_id": "036191",
+          "sha256": "f9f1d048e76e",
+          "pages": [
+            13,
+            13
+          ],
+          "kind": "text",
+          "score": -1.8105,
+          "relevant": false,
+          "text": "Disruptive Technologies We prioritize software and analytics, and telematics. Commitment to Excellence We seek out companies that share our core values of respe"
+        },
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            27,
+            27
+          ],
+          "kind": "text",
+          "score": -3.1942,
+          "relevant": false,
+          "text": "Electrified aircraft, including hybrid-electric and hydrogen-powered technologies, offer the potential for low- to zero-emissions solutions. These innovations, "
+        },
+        {
+          "firm": "TRANE TECHNOLOGIES PLC",
+          "firm_id": "005959",
+          "sha256": "d609b274d265",
+          "pages": [
+            76,
+            77
+          ],
+          "kind": "text",
+          "score": -3.4817,
+          "relevant": false,
+          "text": " Leveraging artificial intelligence (AI) solutions to increase energy efficiency. INNOVATION REVENUE Our internal teams develop innovative new products that ge"
+        },
+        {
+          "firm": "BAKER HUGHES CO",
+          "firm_id": "032106",
+          "sha256": "39d26d3db724",
+          "pages": [
+            28,
+            28
+          ],
+          "kind": "text",
+          "score": -3.4929,
+          "relevant": false,
+          "text": "We know that it is critical to partner with companies and organizations committed to developing state-of-the-art technologies that enhance our core business off"
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "multi-06",
+      "type": "multi",
+      "query": "Which companies are producing or developing sustainable aviation fuel?",
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.3333333333333333,
+        "mrr@10": 0.125,
+        "ndcg@10": 0.1480409554829326
+      },
+      "latency_ms": 12633.903375128284,
+      "expected": [
+        {
+          "firm_id": "030651",
+          "sha256": "d088b59fac1a",
+          "pages": [
+            3,
+            5
+          ]
+        },
+        {
+          "firm_id": "002991",
+          "sha256": "669baa497212",
+          "pages": [
+            22
+          ]
+        },
+        {
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            25,
+            25
+          ],
+          "kind": "text",
+          "score": 6.8152,
+          "relevant": false,
+          "text": "Alaska, in partnership with Microsoft, committed to purchasing the initial output from Twelve’s facility, allowing Twelve to commence construction of their firs"
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            19,
+            20
+          ],
+          "kind": "text",
+          "score": 5.5394,
+          "relevant": false,
+          "text": "Raising the Bar on SAF Infinium is a U.S.-based provider of electrofuels — also known as eFuels. It is producing a sustainable aviation fuel, eSAF, by convertin"
+        },
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            24,
+            25
+          ],
+          "kind": "text",
+          "score": 5.316,
+          "relevant": false,
+          "text": "Total Sustainable Aviation Fuel Sustainable Aviation Fuel (SAF) has the potential to make a significant impact on decarbonizing aviation, and it is perhaps the "
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            4,
+            4
+          ],
+          "kind": "text",
+          "score": 4.9475,
+          "relevant": false,
+          "text": "Sustainable aviation fuel (SAF) is a perfect example. American has a goal to use 10% SAF in 2030. In 2023, we used 2.7 million gallons of SAF — the most we’ve u"
+        },
+        {
+          "firm": "TEXTRON INC",
+          "firm_id": "010519",
+          "sha256": "0d7fbcb8698f",
+          "pages": [
+            14,
+            15
+          ],
+          "kind": "text",
+          "score": 4.1332,
+          "relevant": false,
+          "text": "We’re developing innovative products and technologies that reflect our commitment to sustainability. IN THE AIR: SUSTAINABLE INNOVATION Textron continues to inv"
+        },
+        {
+          "firm": "AMERICAN AIRLINES GROUP INC",
+          "firm_id": "001045",
+          "sha256": "3c18362bacf5",
+          "pages": [
+            14,
+            14
+          ],
+          "kind": "table",
+          "score": 3.6169,
+          "relevant": false,
+          "text": "|STRATEGY LEVER||Sustainable aviation fuel Purchasing and helping scale SAF production| |---|---|---| |**GOALS**||• Replace 10% of our jet fuel with SAF in 2030"
+        },
+        {
+          "firm": "ALASKA AIR GROUP INC",
+          "firm_id": "001230",
+          "sha256": "bd5eba1ba385",
+          "pages": [
+            7,
+            7
+          ],
+          "kind": "text",
+          "score": 3.2169,
+          "relevant": false,
+          "text": "One example is our work on sustainable aviation fuel (SAF), a critical input to our net zero journey. For over a decade, we’ve worked with producers, aviation e"
+        },
+        {
+          "firm": "GREEN PLAINS INC",
+          "firm_id": "181269",
+          "sha256": "741cfdf61032",
+          "pages": [
+            4,
+            4
+          ],
+          "kind": "text",
+          "score": 2.9639,
+          "relevant": true,
+          "text": "From Our Chief Executive Officer As I sat down to write this letter, I looked back on the letters I have written for our past sustainability reports over the ye"
+        },
+        {
+          "firm": "TRIUMPH GROUP INC",
+          "firm_id": "063876",
+          "sha256": "6780764c94bf",
+          "pages": [
+            5,
+            5
+          ],
+          "kind": "text",
+          "score": 2.8748,
+          "relevant": false,
+          "text": "With strong relationships and a diverse portfolio, we are winning in a competitive marketplace. TRIUMPH is committed to enabling the aviation industry’s goal of"
+        },
+        {
+          "firm": "AUTODESK INC",
+          "firm_id": "001878",
+          "sha256": "3d4f347d215d",
+          "pages": [
+            80,
+            81
+          ],
+          "kind": "text",
+          "score": 2.7547,
+          "relevant": false,
+          "text": "Together with the firms participating in WBCSD, we are committed to supporting the development and implementation of those standards. Learn more First Movers Co"
+        }
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Local Postgres + pgvector for the search index.
+#
+#   docker compose up -d db
+#   python -m esg_rag.index            # (re)build the derived index
+#
+# Postgres is a derived view: data/manifest.sqlite + data/chunks/ are the
+# source of truth, so `docker compose down -v` loses nothing that
+# `python -m esg_rag.index` cannot rebuild (apart from embedding time).
+# Dev-only credentials; point DATABASE_URL elsewhere to use another server.
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: esg
+      POSTGRES_PASSWORD: esg
+      POSTGRES_DB: esg
+    ports:
+      - "5433:5432"  # 5432 is often taken by a system Postgres
+    volumes:
+      - esg_pgdata:/var/lib/postgresql/data
+    # HNSW builds want more than the 64 MB default; bulk loads are faster too.
+    command: >
+      postgres
+      -c shared_buffers=512MB
+      -c maintenance_work_mem=1GB
+      -c work_mem=32MB
+      -c max_wal_size=4GB
+    shm_size: 1gb
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U esg -d esg"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+
+volumes:
+  esg_pgdata:

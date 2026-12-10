@@ -1,0 +1,11 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+*.egg-info/
+deploy/out/
+.DS_Store
+web/node_modules/
+web/dist/

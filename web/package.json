@@ -1,0 +1,29 @@
+{
+  "name": "esg-rag-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/vite.mjs vite",
+    "dev:mock": "VITE_MOCK=1 node scripts/vite.mjs vite",
+    "build": "tsc --noEmit && node scripts/vite.mjs vite build",
+    "preview": "node scripts/vite.mjs vite preview",
+    "test": "node scripts/vite.mjs vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^4",
+    "typescript": "~5.8",
+    "vite": "^6",
+    "vitest": "^3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

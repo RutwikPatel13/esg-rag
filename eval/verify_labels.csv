@@ -1,0 +1,97 @@
+sha256,firm_id,expected,note
+73aa876e4a773ce6cf98f841ce76f780cefa4ceb7d7f0b6041d19595190719b9,175307,accepted,"Douglas Emmett 2023 ESG report, PDF made 2024-05"
+37ecd0fcd4aaf156824170fc415bc3f48bfd579975f1e8d377c0fc8dccb7b53e,111864,accepted,Cognizant 2023 report; covers fiscal year 2023
+8ac8f019c7d31374dd2f948e173b77672379b016e153703077cb8386d82b890a,027638,rejected,"Howmet Aerospace ESG report, not Alcoa"
+e4606dd856ac6056819b4d4d5b041cb6b2f019e5f45f1d1385863972de14a314,002312,accepted,"Robert Half ESG Report 2023 (fiscal 2023), hosted on subsidiary Protiviti's site"
+116163afb8b615f7a9002a903bf45d8095664087b7fa0bdb6128d4b5eca6dde9,065343,accepted,PriceSmart ESR report FY2023 (Sep 2022 - Aug 2023)
+1aeb4b497610585df1f48da2cc6fc85e445396b609590f244fef33329a2a21cf,001078,accepted,"Abbott 2023 Global Sustainability Report, June 2024"
+b97e2975241113b547e4bf1a8aa49c6aa4d1c9d64fe1b6f97c914c9c10cd4ef2,003580,rejected,"Maxim Crane Works ESG report, not Crane Co"
+20e808d967d14ab0017f7f099a1086d8927f6f71808e1f631953caa2a28c43cc,012635,uncertain,"Fiserv Environmental Policy, 4 pages: right firm, not a report"
+815fa7407861680904e031c298147450f117798295ad4f4fb69bc5ab77b7ad4c,007401,rejected,Peabody Energy ESG report claimed by MillerKnoll
+cfb0a06c36e1308807ce445c1af8e2b836c334511f11bcac370e300d4d0b2dfc,266257,rejected,Cathay Capital Mid Cap II fund ESG report
+152032c2efd5f6ac37c616872e616214241273ad3498d001dbc4b4f36aab7107,158742,accepted,"MarketAxess 2023 ESG report, calendar 2023"
+b4aaa48d3531ca0813b88f5708ad595108b3d60fc100abdb511f835525b60411,004640,accepted,Fifth Third Bancorp 2023 Sustainability Report (shared hash)
+b4aaa48d3531ca0813b88f5708ad595108b3d60fc100abdb511f835525b60411,005072,rejected,Fifth Third report claimed by Ally Financial
+b4aaa48d3531ca0813b88f5708ad595108b3d60fc100abdb511f835525b60411,025318,rejected,Fifth Third report claimed by U S Physical Therapy
+b4aaa48d3531ca0813b88f5708ad595108b3d60fc100abdb511f835525b60411,158053,rejected,Fifth Third report claimed by New York Mortgage Trust
+4b60a6fecc5f5cc4c011a892006f2bd3691e4ed5977f88ec67d82e850d6efeb7,005518,accepted,"Hasbro 2023 ESG report, calendar 2023"
+0a74fcb3542e80c444685548f764a3618afaf0b96adc4e0707c6778f19723fdd,003851,rejected,Delta Electronics (Taiwan) ESG implementation table
+1f9177c40d26692473cf8175539b0c2f699351ce4d1ef2c0ed48a384138f77e5,175319,rejected,Guerdon Associates ESG incentives survey
+98e74bf4b9d4a5464e514e3522530c0e41bdd94e595971eab9d3e6d1d879d2af,061188,accepted,SVC 2023 Sustainability Supplement (7 pp); supplements are accepted
+92c7af7b90ccb138b343ff5885f2d2c63217ca5d1e78032a104ccb3eac40003b,002101,rejected,Press release announcing the ESG report
+1901cb426a5b85ba318543ff7bd6137a31db7212825183f8eab1928d95f8e5a8,009555,accepted,Sealed Air 2023 Global Impact Report
+526aab662edcf0fb144e92d8c5bd1dada3c49a9580bc9e09035f4fcccb0774ed,009465,rejected,"Schlumberger UK pension scheme TCFD report, May 2026"
+1ffb366c8f3c2213d9a699b7d5dd1b632e3fc2582a7b03d03b427a3884b12e27,021808,rejected,VICI Properties 2022-2023 ESG report claimed by Caesars
+bf255142f9dc370917391cd4c126aef2aef3565f9a94d932df26478b628ad3df,021503,rejected,Gebr. Kemper (Germany) report claimed by Kemper Corp
+95145fbce330917d9e3fc693ba3af5b8b0b58e8f913fb063e4c9cbdcc8d784d2,014084,accepted,"Albany International 2023 Sustainability Report, Jan-Dec 2023"
+1576feccaf929438ac59d049e7f1f31af05db954c3cf68a9031a7c9b10abeae8,024856,accepted,Gilead 2023 ESG Impact Report (shared hash)
+1576feccaf929438ac59d049e7f1f31af05db954c3cf68a9031a7c9b10abeae8,035638,rejected,Gilead report claimed by Vir Biotechnology
+c54a3163f8698780b15449b485d104a3569d38ee939c70ac1831f107c20e9a39,178073,rejected,"B. Riley newsletter on ESG trends, not a sustainability report"
+2e22b9dc499c0241f874e221812cf8020f679c26d05f534bd4a1666f8c2c0f0f,007526,rejected,QuidelOrtho inaugural report covers calendar 2022
+4db6f8702b9e7c92a661166b92ccb7e960bc3b0392f560d82367707da5157c9e,007906,rejected,Nike 2023 proxy statement
+dc01de68875cdee1bdea071c81cf1a22d40021138c76a80ad30919c49e209795,029621,rejected,Teck Resources report claimed by Steel Connect
+db8501c01239a8048cdb7dbf8e2412288836e4836c223af80780eed5d14aba02,063892,rejected,Royal Bank of Canada ESG report claimed by NOV
+16e6e0b0d4bb670723f27826e7102cb7816a0520d2b86c8c7ea9a4173fe51d73,004498,rejected,Nippon Steel report claimed by Insteel (known bad)
+ca8e46526e96cb67894ba4d35b8d11924126617e2576332ec12dc993c0e27919,008549,accepted,"ConocoPhillips 2023 Sustainability Report, Sep 2024"
+a73cb786df6fe93e1604f1a4a79f2e8e4695dd56a5983e746489fbd0489067fc,012615,accepted,"M/I Homes 2023 ESG report, May 2024"
+3f56aea64357764beb6cabd071e396f496d2d4263d99c1d105c513dcba52d6ed,010121,rejected,Reinsurance Group of America report claimed by Navient
+fbc244d0b33a44442105e1648a73da96cd2218accb7c57597696053139da926d,061356,accepted,"Novanta 2023 Sustainability Report, Jan-Dec 2023"
+cb5fd85682409786d3470c62a3b8698b3d8095493ab0eadd33da0d320bf61fb9,009599,rejected,Diversified Energy report claimed by Semtech
+6b6bb4713ca501eb663ef7cb5ca1c0f98485eb6783d224103ebca71c56e13d28,029389,rejected,SmartCentres (Canada) report claimed by Simon Property
+459391574033bc05b4c1d89c382b7c5ac4b0b3fd36877eeec12902a59066fd71,003619,accepted,Crown Holdings 2023 Sustainability Report on crowncork.com
+fa19895a1693b8d00b85c946758c33cfa130b55c8d8f69835c8159f2fc8a1442,017245,rejected,Trustco Group Holdings (Namibia) annual report
+90642f6bb578d5b171edf60cffe604f0e789e127e91ff46365e1be6e83a38373,028070,accepted,AdvanSix 2023 Sustainability Report
+f976721d6e6038bdc7ad56703d7146f1cacb69700d4e37ca3aa9132eb0245053,150937,accepted,Seagate FY2023 ESG report (FY ended June 2023)
+5d189243b0035ac15c2ea0a171bae9586430ca9263c878a493ed988fcf0eee86,135484,rejected,Maire (Italy) report claimed by Frontier Communications
+b912165eb41e7b75be011832e631f2d8ad1c0df2f93a744f991d5c2596f3c5e6,025633,accepted,"Omega Healthcare 2023 ESG summary, Jan-Dec 2023"
+554d4a23db1acb3f588c3f1732149a45868ef1f131de79c267bb50806e6d56bb,018624,rejected,Premium Brands Holdings report claimed by Premier Inc
+de8fe799e018386c04a1778be2a8f45c527f655cba8e639e84b0ed18536e4ad2,179132,rejected,Equinox Gold report page claimed by Orion Group
+fe2ad10f61655c32a0dd3d111f554c842737185d9d04a2c89db445facff8cb28,010903,accepted,UnitedHealth Group 2023 Sustainability Report
+b0decefbd348d63d55392c4094b8fa943ca00b89a75dc3b20b146d7139dfdde4,005560,accepted,Hecla 2023 Sustainability Report
+7d80965a1ee03205bf0431265c78dc7296f913ece8909283e3af2968e8c2ce53,192255,accepted,Acadia Healthcare 2023 Sustainability Report
+923fc54e3b59fe6b90785dc7b0a6728cb67ce9bc5071640a064e5107471220a7,015520,rejected,Signet fiscal 2023 ended Jan 2023 = Compustat FY2022
+b76cece0d064fc798e45b80d6e4079fac46648274edd5d27918e1faa111d4f53,007637,accepted,"Viatris 2023 Sustainability Report, calendar 2023"
+00f5cc1ff6c54e1d922ec894a08029219a67c22f9b32b61f16114aa0a9bd5fca,015111,rejected,Kimco Q3 2023 ESG deck claimed by RPT Realty (known bad)
+00f5cc1ff6c54e1d922ec894a08029219a67c22f9b32b61f16114aa0a9bd5fca,028323,rejected,Kimco Q3 2023 ESG deck claimed by Acadia Realty (known bad)
+00f5cc1ff6c54e1d922ec894a08029219a67c22f9b32b61f16114aa0a9bd5fca,024731,uncertain,"Kimco's own quarterly ESG presentation, not a report"
+078d79f38bf1bc7b2f20fe6919ff9041446b1e672e26b1141ef11a056e61a253,002184,rejected,TELUS report claimed by Best Buy
+078d79f38bf1bc7b2f20fe6919ff9041446b1e672e26b1141ef11a056e61a253,010411,rejected,TELUS report claimed by Telephone & Data Systems
+078d79f38bf1bc7b2f20fe6919ff9041446b1e672e26b1141ef11a056e61a253,026061,rejected,TELUS report claimed by Match Group
+0b90e89a9e0e23b025869553722c55237e45f98ddd89c9278c9207e32eca67ee,020686,accepted,Synchrony 2023 ESG report
+0b90e89a9e0e23b025869553722c55237e45f98ddd89c9278c9207e32eca67ee,035708,rejected,Synchrony report claimed by Progyny
+1fec51f1af3e8d768ea19368cef768947f89d083401b1d10c03c1240827d21e7,014477,rejected,GreenWaste report claimed by Waste Management
+225d9261ed43db0409d1e2a191178111f7d87f6f5522053f72d4be555639c187,183903,rejected,Calix Limited (Australia) report claimed by Calix Inc
+35edd596c52c52e05f19a825be6618d9dd0767f6983d423ad9b72ea57f201d50,010894,rejected,UDR report labelled 2023 but covers the 2022 reporting period
+570c97427b65d5258b07ea4b3c8633860ceabef95eb3754a194a26d6ec5a4a83,008692,rejected,PotlatchDeltic 2022 ESG report
+7eda3ec4702bad0f68f53d567c3f1bfafeb8d028f695401853e99ea43f34719c,010735,rejected,Trinity Industrial Corp (Japan)
+9a38bff48f590d29d7ad0d0c69eb4a59e1e3453d446b697f6db371dbe15d2e50,037407,rejected,M.P. Evans (palm oil) claimed by MP Materials
+a35f3135021a272322e1f1c3d9578c480c015df8b86284c92a581a3979805f83,004093,rejected,Duke CDP Climate Change 2023 response reports 2022 data
+eea0a59104e9d5a1f44c5e740f49ed655e51f937a990da718b26f03e9a733a21,008264,rejected,PG&E CDP Climate Change 2023 response reports 2022 data
+deabc8bc36e511b2ca660135dc3fa97cc32c926cee70f07cdd7bdafe87dbf97a,030284,rejected,Liberty Latin America report claimed by Liberty Energy
+ffa7f661dea29028b682fa5994d92c0707340aae91f66c3f48b80f41aa0be687,013714,rejected,Paramount Group (REIT) report claimed by Paramount Global
+faf5f11072ec252ccda94fe9081244c145d7a306a4f77af3098f2b28062123e5,066446,rejected,Quanta Computer (Taiwan) report claimed by Quanta Services
+0219eeda9e6466a1189aa71b8de358d8a04bceee464a4b6d7bb03bf106a2a5dc,029984,accepted,"Prologis 2023-24 ESG Report, performance as of Dec 31 2023"
+0219eeda9e6466a1189aa71b8de358d8a04bceee464a4b6d7bb03bf106a2a5dc,163884,rejected,Prologis report claimed by Franklin Street Properties
+bf04f5c219e1644af3abfa783aef2eac23c3aef65f2f12efa8e31ee0f81606d9,007022,rejected,Neiman Marcus Group report claimed by Marcus Corp
+8ddc77e00e626f6837d78d2c4428d1e93d34977d6c1b8bb17988295d88605233,028034,accepted,"holdout: Chubb 2023 Sustainability Report (Swiss CO art. 964b), FY2023"
+868c8c8a0b3e2f0f9423c640a7b4d3d46fd0268c4a964eba4a57da87699231bc,030612,rejected,holdout: Alpine ESG Merger Arbitrage Fund SFDR disclosure claimed by Amedisys
+457cd272ec1ad7df7c583cd099bbe836998082ab71b832c86aadde34295e8ac2,011854,rejected,"holdout: National MI 2023 report made March 2023, so it reports 2022"
+d2fb4f460378e0296b428805e58e58f82379308c90f6cc84aed5217dcd0e8bcd,007116,rejected,holdout: Vienna Insurance Group engagement report claimed by Mattel
+3de8fa5703aa9642e97d283572ac20411013d605e6a7557c15a68343fc5bfb4e,031846,rejected,holdout: Darden SASB table for fiscal 2022 (ended May 2022)
+4f1c667138488358701c2bc00300a9808c9980810cbbdd37984f90f41bd34175,160479,rejected,holdout: Public Storage report claimed by Extra Space Storage
+557d5ab913e69d83927443b3b1b181e73780d434f89f686152353132ce8646ca,001919,accepted,"holdout: Avnet FY23 report, July 2022 - July 1 2023 = Compustat FY2023"
+32926c8bf92ed6cb30ffade8962504e137f8516fc6159fcb341e66ca799d37b6,006100,rejected,holdout: China Modern Dairy ESG report claimed by InterDigital
+565d763fd0c07d6d11e398a76db4c5420216a3e9c79d0dab8c898c1863b26c2d,016188,rejected,holdout: Cognex 2022 Sustainability Report
+fc34e4289962f51a1f624a2dcaa2996753c9ea5c113133746a674a65563ed393,014489,rejected,holdout: Dellner Couplers report claimed by Dell Technologies
+881fe01ed61fc753dedd07ef5b89f2af2bbeb62e851f1f96aa788f97361166ea,163983,rejected,holdout: TreeHouse 2023 TCFD report (July 2023) reports on 2022
+b8563c5ee03b181828ee211dd1d505b2084dffa664a39ffc0aa79613e807cd19,030384,rejected,holdout: First Capital REIT (Canada) report claimed by First Industrial Realty
+f024dbeb7876dfd10eaa4e584f940837dc4e32d18c11b9abc8d93165f526c41d,017195,rejected,holdout: National Bank of Canada report claimed by First Financial Bancorp
+f5e4e4ea612c59803b9e92c334b05bd89278c97df27970337f40369e6fe5ba68,175900,accepted,"holdout: Sally Beauty ESG 2023 summary (12 pp), FY ends Sept 2023"
+bbbd550f5d9d26c8ed8b115c60896a119e318e74a98c628d062146a789df42f5,036190,accepted,holdout: Otis 2023 ESG Report
+db8501c01239a8048cdb7dbf8e2412288836e4836c223af80780eed5d14aba02,002005,rejected,holdout: Royal Bank of Canada report claimed by Bank of Hawaii
+af72259ce33a59cd6849e96d4f57ba4f623deaa78a859f7350e903bf7f4bd836,005968,rejected,holdout: Ryerson 'Sustainability Report 2023' highlights are 2022 data
+93fbeeb3e041a710ffd8fe0ff4fb22c64c16eb015a047b2da54a5c737a526b70,025313,rejected,holdout: STERIS fact sheet for fiscal 2025
+fa086a2e8dc56c735287d719c70a7e2360e064d0de5d527974f6f379cb2280df,012459,rejected,holdout: Owens Corning report claimed by NVR
+d7421375b8bdd057a0f932b1cb2a91535d17036ce9cfaeef38ff811bcafd1f5e,061494,accepted,holdout: Henry Schein 2023 Sustainability at a Glance (4 pp supplement)
+d136442c6f14f9ded537230326f4e94efe4c2d301bf3cdd67e282eacce887985,001004,rejected,holdout: AAR FY2023 ended May 31 2023 = Compustat FY2022
+4bbbe071127dc483429a7fda8492b7a912e01313835e235bb79539c0ab3dc7f8,024925,accepted,holdout: Roper Technologies 2023 ESG report hosted on subsidiary Clinisys' site

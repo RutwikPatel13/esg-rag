@@ -1,0 +1,26 @@
+{
+ "batchcomplete": true,
+ "query": {
+  "pages": [
+   {
+    "pageid": 2676045,
+    "ns": 0,
+    "title": "List of S&P 500 companies",
+    "revisions": [
+     {
+      "revid": 1265958787,
+      "parentid": 1265900000,
+      "timestamp": "2024-12-30T18:02:11Z",
+      "slots": {
+       "main": {
+        "contentmodel": "wikitext",
+        "contentformat": "text/x-wiki",
+        "content": "{{Short description|none}}\nThe '''S&P 500''' ...\n== S&P 500 component stocks ==\n{| class=\"wikitable sortable\" id=\"constituents\"\n! Symbol !! Security !! GICS Sector !! GICS Sub-Industry !! Headquarters Location !! Date added !! CIK !! Founded\n|-\n| {{NasdaqSymbol|AAPL}} || [[Apple Inc.]] || Information Technology || Technology Hardware || [[Cupertino, California]] || 1982-11-30 || 0000320193 || 1977\n|-\n| {{NasdaqSymbol|GOOGL}} || [[Alphabet Inc.]] (Class A) || Communication Services || Interactive Media || [[Mountain View, California]] || 2014-04-03 || 0001652044 || 1998\n|-\n| {{NasdaqSymbol|GOOG}} || [[Alphabet Inc.]] (Class C) || Communication Services || Interactive Media || [[Mountain View, California]] || 2006-04-03 || 0001652044 || 1998\n|-\n| {{NyseSymbol|BRK.B}} || [[Berkshire Hathaway]] || Financials || Multi-Sector Holdings || [[Omaha, Nebraska]] || 2010-02-16 || 0001067983 || 1839\n|-\n|{{NyseSymbol|PG}}\n|[[Procter & Gamble]]\n|Consumer Staples\n|Personal Products\n|[[Cincinnati, Ohio]]\n|1957-03-04\n|0000080424\n|1837\n|-\n| {{NyseSymbol|ZZZQ}} || [[Not In SEC Map Corp]] || Industrials || Machinery || [[Nowhere]] || 2024-01-01 || 0009999999 || 1900\n|}\n\n== Selected changes to the list of S&P 500 components ==\n{| class=\"wikitable sortable\" id=\"changes\"\n! Date !! Added Ticker !! Added Security !! Removed Ticker\n|-\n| December 23, 2024 || {{NyseSymbol|XYZ}} || Example || {{NyseSymbol|IBM}}\n|}\n"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/nport" xmlns:com="http://www.sec.gov/edgar/common" xmlns:ncom="http://www.sec.gov/edgar/nportcommon" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <headerData>
+    <submissionType>NPORT-P</submissionType>
+    <isConfidential>false</isConfidential>
+    <filerInfo>
+      <filer><issuerCredentials><cik>0001100663</cik><ccc>XXXXXXXX</ccc></issuerCredentials></filer>
+      <seriesClassInfo><seriesId>S000004310</seriesId><classId>C000000000</classId></seriesClassInfo>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <genInfo>
+      <regName>iShares Trust</regName>
+      <regFileNumber>811-09729</regFileNumber>
+      <regCik>0001100663</regCik>
+      <regLei>549300Z5JN0L5ZXGY145</regLei>
+      <regStreet1>400 Howard Street</regStreet1>
+      <regCity>San Francisco</regCity>
+      <regStateConditional regCountry="US" regState="US-CA"/>
+      <regZipOrPostalCode>94105</regZipOrPostalCode>
+      <regPhone>415-670-2000</regPhone>
+      <seriesName>iShares Core S&amp;P 500 ETF</seriesName>
+      <seriesId>S000004310</seriesId>
+      <seriesLei>549300XXXXXXXXXXXX01</seriesLei>
+      <repPdEnd>2025-03-31</repPdEnd>
+      <repPdDate>2024-12-31</repPdDate>
+      <isFinalFiling>N</isFinalFiling>
+    </genInfo>
+    <fundInfo>
+      <totAssets>600000000000.00</totAssets>
+      <totLiabs>1000000.00</totLiabs>
+      <netAssets>599999000000.00</netAssets>
+    </fundInfo>
+    <invstOrSecs>
+      <invstOrSec>
+        <name>Apple Inc</name>
+        <lei>HWUPKR0MPOU8FGXBT394</lei>
+        <title>Apple Inc</title>
+        <cusip>037833100</cusip>
+        <identifiers><isin value="US0378331005"/></identifiers>
+        <balance>1000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>45000000000.00</valUSD>
+        <pctVal>0.5</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+        <fairValLevel>1</fairValLevel>
+        <securityLending><isCashCollateral>N</isCashCollateral><isNonCashCollateral>N</isNonCashCollateral><isLoanByFund>N</isLoanByFund></securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Alphabet Inc</name>
+        <lei>N/A</lei>
+        <title>Alphabet Inc Class A</title>
+        <cusip>02079K305</cusip>
+        <identifiers><isin value="US02079K3059"/><ticker value="GOOGL US"/></identifiers>
+        <balance>1000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>15000000000.00</valUSD>
+        <pctVal>0.5</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+        <fairValLevel>1</fairValLevel>
+        <securityLending><isCashCollateral>N</isCashCollateral><isNonCashCollateral>N</isNonCashCollateral><isLoanByFund>N</isLoanByFund></securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Alphabet Inc</name>
+        <lei>N/A</lei>
+        <title>Alphabet Inc Class C</title>
+        <cusip>02079K107</cusip>
+        <identifiers><isin value="US02079K1079"/><ticker value="GOOG US"/></identifiers>
+        <balance>1000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>12000000000.00</valUSD>
+        <pctVal>0.5</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+        <fairValLevel>1</fairValLevel>
+        <securityLending><isCashCollateral>N</isCashCollateral><isNonCashCollateral>N</isNonCashCollateral><isLoanByFund>N</isLoanByFund></securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Berkshire Hathaway Inc</name>
+        <lei>N/A</lei>
+        <title>Berkshire Hathaway Inc</title>
+        <cusip>084670702</cusip>
+        <identifiers><isin value="US0846707026"/><ticker value="BRK/B"/></identifiers>
+        <balance>1000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>10000000000.00</valUSD>
+        <pctVal>0.5</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+        <fairValLevel>1</fairValLevel>
+        <securityLending><isCashCollateral>N</isCashCollateral><isNonCashCollateral>N</isNonCashCollateral><isLoanByFund>N</isLoanByFund></securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Procter &amp; Gamble Co/The</name>
+        <lei>N/A</lei>
+        <title>Procter &amp; Gamble Co/The</title>
+        <cusip>742718109</cusip>
+        <identifiers><isin value="US7427181091"/></identifiers>
+        <balance>1000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5000000000.00</valUSD>
+        <pctVal>0.5</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+        <fairValLevel>1</fairValLevel>
+        <securityLending><isCashCollateral>N</isCashCollateral><isNonCashCollateral>N</isNonCashCollateral><isLoanByFund>N</isLoanByFund></securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>International Business Machines Corp</name>
+        <lei>N/A</lei>
+        <title>International Business Machines Corp</title>
+        <cusip>459200101</cusip>
+        <identifiers><isin value="US4592001014"/><ticker value="IBM"/></identifiers>
+        <balance>1000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>4000000000.00</valUSD>
+        <pctVal>0.5</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+        <fairValLevel>1</fairValLevel>
+        <securityLending><isCashCollateral>N</isCashCollateral><isNonCashCollateral>N</isNonCashCollateral><isLoanByFund>N</isLoanByFund></securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Bancorp</name>
+        <lei>N/A</lei>
+        <title>First Bancorp</title>
+        <cusip>318672706</cusip>
+        <identifiers><isin value="PR3186727065"/></identifiers>
+        <balance>1000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>1000.00</valUSD>
+        <pctVal>0.5</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+        <fairValLevel>1</fairValLevel>
+        <securityLending><isCashCollateral>N</isCashCollateral><isNonCashCollateral>N</isNonCashCollateral><isLoanByFund>N</isLoanByFund></securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BlackRock Cash Funds: Institutional, SL Agency Shares</name>
+        <lei>N/A</lei>
+        <title>BlackRock Cash Funds: Institutional, SL Agency Shares</title>
+        <cusip>066922477</cusip>
+        <identifiers><isin value="US0669224778"/></identifiers>
+        <balance>1000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>1000000.00</valUSD>
+        <pctVal>0.5</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>STIV</assetCat>
+        <issuerCat>RF</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+        <fairValLevel>1</fairValLevel>
+        <securityLending><isCashCollateral>N</isCashCollateral><isNonCashCollateral>N</isNonCashCollateral><isLoanByFund>N</isLoanByFund></securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>S&amp;P500 EMINI FUT  MAR25</name>
+        <lei>N/A</lei>
+        <title>S&amp;P500 EMINI FUT  MAR25</title>
+        <cusip>000000000</cusip>
+        <identifiers><other otherDesc="INTERNAL" value="X123"/></identifiers>
+        <balance>1000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>-100.00</valUSD>
+        <pctVal>0.5</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DFE</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+        <fairValLevel>1</fairValLevel>
+        <securityLending><isCashCollateral>N</isCashCollateral><isNonCashCollateral>N</isNonCashCollateral><isLoanByFund>N</isLoanByFund></securityLending>
+      </invstOrSec>
+    </invstOrSecs>
+  </formData>
+</edgarSubmission>

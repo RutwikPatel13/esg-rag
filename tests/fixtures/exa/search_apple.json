@@ -1,0 +1,76 @@
+{
+ "requestId": "b5947044c4b78efa9552a7c89b306d95",
+ "resolvedSearchType": "",
+ "searchTime": 312.4,
+ "results": [
+  {
+   "id": "https://www.apple.com/environment/pdf/Apple_Environmental_Progress_Report_2025.pdf",
+   "title": "Apple Environmental Progress Report 2025",
+   "url": "https://www.apple.com/environment/pdf/Apple_Environmental_Progress_Report_2025.pdf",
+   "publishedDate": "2025-04-16T00:00:00.000Z",
+   "author": null,
+   "favicon": "https://www.apple.com/favicon.ico"
+  },
+  {
+   "id": "https://www.apple.com/environment/pdf/Apple_Environmental_Progress_Report_2024.pdf",
+   "title": "Environmental Progress Report 2024",
+   "url": "https://www.apple.com/environment/pdf/Apple_Environmental_Progress_Report_2024.pdf",
+   "publishedDate": "2024-04-18T00:00:00.000Z",
+   "author": null
+  },
+  {
+   "id": "https://www.apple.com/environment/",
+   "title": "Environment - Apple",
+   "url": "https://www.apple.com/environment/",
+   "publishedDate": null,
+   "author": null
+  },
+  {
+   "id": "https://s203.q4cdn.com/367071867/files/doc_downloads/2025/Apple_ESG_Data_Supplement_FY2024.pdf",
+   "title": "Apple ESG Data Supplement FY2024",
+   "url": "https://s203.q4cdn.com/367071867/files/doc_downloads/2025/Apple_ESG_Data_Supplement_FY2024.pdf",
+   "publishedDate": "2025-05-01T00:00:00.000Z",
+   "author": null
+  },
+  {
+   "id": "https://www.applehospitality.com/wp-content/uploads/2025/05/2024-Sustainability-Report.pdf",
+   "title": "Apple Hospitality REIT 2024 Sustainability Report",
+   "url": "https://www.applehospitality.com/wp-content/uploads/2025/05/2024-Sustainability-Report.pdf",
+   "publishedDate": "2025-05-20T00:00:00.000Z",
+   "author": null
+  },
+  {
+   "id": "https://www.apple.com/newsroom/pdfs/Apple-Q4-FY24-press-release.pdf",
+   "title": "Apple reports fourth quarter results - press release",
+   "url": "https://www.apple.com/newsroom/pdfs/Apple-Q4-FY24-press-release.pdf",
+   "publishedDate": "2024-10-31T00:00:00.000Z",
+   "author": null
+  },
+  {
+   "id": "https://www.ceres.org/sites/default/files/reports/2025/apple-climate-review.pdf",
+   "title": "Climate review of tech giants 2025",
+   "url": "https://www.ceres.org/sites/default/files/reports/2025/apple-climate-review.pdf",
+   "publishedDate": "2025-02-01T00:00:00.000Z",
+   "author": "Ceres"
+  },
+  {
+   "id": "https://www.responsibilityreports.com/HostedData/ResponsibilityReports/PDF/NASDAQ_AAPL_2024.pdf",
+   "title": "Environmental Progress Report",
+   "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReports/PDF/NASDAQ_AAPL_2024.pdf",
+   "author": null
+  },
+  {
+   "id": "https://investor.apple.com/sec-filings/default.aspx",
+   "title": "SEC Filings - Apple",
+   "url": "https://investor.apple.com/sec-filings/default.aspx",
+   "publishedDate": null,
+   "author": null
+  }
+ ],
+ "costDollars": {
+  "total": 0.004,
+  "search": {
+   "neural": 0.004
+  }
+ }
+}

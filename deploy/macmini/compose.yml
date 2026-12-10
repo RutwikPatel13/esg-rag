@@ -1,0 +1,69 @@
+# ESG Report Search on the home server (macmini), as ~/stacks/esg-rag/compose.yml.
+# Its own compose project, so it can't touch ~/sites. Both containers sit on
+# the external sandbox_net, which the host firewall keeps off the LAN; nothing
+# is published to the host. The Cloudflare tunnel (sites-tunnel, also on
+# sandbox_net) routes esg.rutwik.dev to http://esg-rag:8000.
+#
+# Secrets live in env/*.env (chmod 600), never in git:
+#   env/esg-rag-db.env  POSTGRES_PASSWORD
+#   env/esg-rag.env     DATABASE_URL, optional GEMINI_API_KEY / GROQ_API_KEY + ESG_RAG_LLM_ORDER
+#
+# The database is loaded once from a pg_dump snapshot (see deploy/macmini/README.md)
+# and is only read afterwards; app.sqlite (query + feedback log) is in esg_rag_data.
+
+networks:
+  sandbox_net: { external: true }
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "3" }
+
+services:
+  esg-rag:
+    image: ghcr.io/rutwikpatel13/esg-rag:${ESG_RAG_TAG:-latest}
+    container_name: esg-rag
+    restart: unless-stopped
+    init: true
+    env_file: ./env/esg-rag.env
+    volumes: [esg_rag_data:/home/app/data]
+    depends_on:
+      esg-rag-db: { condition: service_healthy }
+    networks: [sandbox_net]
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    mem_limit: 1g   # measured peak ~800 MiB during a rerank; 768m got OOM-killed
+    cpus: 2.0
+    logging: *logging
+
+  esg-rag-db:
+    image: pgvector/pgvector:pg17
+    container_name: esg-rag-db
+    restart: unless-stopped
+    env_file: ./env/esg-rag-db.env
+    environment:
+      POSTGRES_USER: esg
+      POSTGRES_DB: esg
+    # Whole index is ~150 MB on disk, so 128 MB of buffers keeps the hot part
+    # (HNSW graph + chunk text) cached. maintenance_work_mem is for the one-off restore.
+    command: >
+      postgres
+      -c shared_buffers=128MB
+      -c effective_cache_size=256MB
+      -c work_mem=16MB
+      -c maintenance_work_mem=256MB
+      -c max_connections=20
+    shm_size: 256m
+    volumes: [esg_rag_pgdata:/var/lib/postgresql/data]
+    networks: [sandbox_net]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U esg -d esg"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    logging: *logging
+
+volumes:
+  esg_rag_pgdata:
+  esg_rag_data:

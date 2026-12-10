@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<author><email>webmaster@sec.gov</email><name>Webmaster</name></author>
+<company-info>
+<cik>0001100663</cik>
+<conformed-name>iShares Trust</conformed-name>
+<fiscal-year-end>0331</fiscal-year-end>
+<state-location>CA</state-location>
+</company-info>
+<id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=S000004329</id>
+<title>iShares Trust  (S000004329)</title>
+<updated>2025-03-31T00:00:00-04:00</updated>
+<entry>
+<category label="form type" scheme="https://www.sec.gov/" term="NPORT-P"/>
+<content type="text/xml">
+<accession-number>0001752724-25-020002</accession-number>
+<act>40</act>
+<file-number>811-09729</file-number>
+<filing-date>2025-01-28</filing-date>
+<filing-href>https://www.sec.gov/Archives/edgar/data/1100663/000175272425020002/0001752724-25-020002-index.htm</filing-href>
+<filing-type>NPORT-P</filing-type>
+<film-number>25000000</film-number>
+<form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+<size>3 MB</size>
+</content>
+<id>urn:tag:sec.gov,2008:accession-number=0001752724-25-020002</id>
+<link href="https://www.sec.gov/Archives/edgar/data/1100663/000175272425020002/0001752724-25-020002-index.htm" rel="alternate" type="text/html"/>
+<summary type="html"> &lt;b&gt;Filed:&lt;/b&gt; 2025-01-28 &lt;b&gt;AccNo:&lt;/b&gt; 0001752724-25-020002 &lt;b&gt;Size:&lt;/b&gt; 3 MB</summary>
+<title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+<updated>2025-01-28T16:05:12-05:00</updated>
+</entry>
+<entry>
+<category label="form type" scheme="https://www.sec.gov/" term="NPORT-P"/>
+<content type="text/xml">
+<accession-number>0001752724-24-240002</accession-number>
+<act>40</act>
+<file-number>811-09729</file-number>
+<filing-date>2024-10-29</filing-date>
+<filing-href>https://www.sec.gov/Archives/edgar/data/1100663/000175272424240002/0001752724-24-240002-index.htm</filing-href>
+<filing-type>NPORT-P</filing-type>
+<film-number>25000000</film-number>
+<form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+<size>3 MB</size>
+</content>
+<id>urn:tag:sec.gov,2008:accession-number=0001752724-24-240002</id>
+<link href="https://www.sec.gov/Archives/edgar/data/1100663/000175272424240002/0001752724-24-240002-index.htm" rel="alternate" type="text/html"/>
+<summary type="html"> &lt;b&gt;Filed:&lt;/b&gt; 2024-10-29 &lt;b&gt;AccNo:&lt;/b&gt; 0001752724-24-240002 &lt;b&gt;Size:&lt;/b&gt; 3 MB</summary>
+<title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+<updated>2024-10-29T16:05:12-05:00</updated>
+</entry>
+</feed>

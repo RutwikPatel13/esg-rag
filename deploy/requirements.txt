@@ -1,0 +1,9 @@
+# Runtime dependencies of the API only (no PyMuPDF: parsing never runs on the Space).
+# Pinned to the versions the local .venv runs and tests with.
+httpx==0.28.1
+psycopg[binary]==3.3.6
+pgvector==0.5.0
+fastembed==0.8.1
+numpy==2.5.3
+fastapi==0.142.2
+uvicorn==0.54.0

@@ -1,0 +1,8 @@
+# Build context for deploy/macmini/Dockerfile: only src/, web/ and deploy/requirements.txt are used.
+**
+!src/esg_rag/**
+!web/**
+!deploy/requirements.txt
+web/node_modules
+web/dist
+**/__pycache__
